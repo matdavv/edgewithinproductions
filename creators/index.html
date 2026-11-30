@@ -1500,6 +1500,7 @@
               <option value="full">Full Episode · from A$1,900</option>
               <option value="series">Series · 4+ episodes · A$1,750/ep</option>
               <option value="monthly">Monthly plan · A$3,300/month</option>
+              <option value="edit">Edit only · your recording · A$1,200/ep</option>
               <option value="production">Production days · from A$2,000</option>
               <option value="call">A quick call first</option>
               <option value="not-sure">Not sure yet</option>
@@ -1691,8 +1692,8 @@
   });
 
   const META_PIXEL_ID = '';
-  const PACKAGE_VALUES = { creator: 750, full: 1900, series: 7000, monthly: 9900, production: 2000 };
-  const PACKAGE_OPTIONS = ['creator', 'full', 'series', 'monthly', 'production', 'call', 'not-sure'];
+  const PACKAGE_VALUES = { creator: 750, full: 1900, series: 7000, monthly: 9900, production: 2000, edit: 1200 };
+  const PACKAGE_OPTIONS = ['creator', 'full', 'series', 'monthly', 'production', 'edit', 'call', 'not-sure'];
 
   function initMetaPixel(id) {
     if (!id || window.fbq) return;
