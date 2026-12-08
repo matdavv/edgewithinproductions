@@ -168,3 +168,17 @@ details.reveal-more > summary:hover { background: rgba(184,134,11,0.12); }
   .cs-grid .tier-list li { flex: 1 1 auto; display: flex; align-items: center; }
   .cs-grid .tier-list li::before { top: 50%; transform: translateY(-50%); }
 }
+
+/* Recent sets gallery */
+.sets-lead { color: var(--grey, #a3a3a3); margin: 8px 0 28px; }
+.sets-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.sets-grid figure { margin: 0; }
+.sets-grid picture { display: block; background: #1b1814; border-radius: 6px; overflow: hidden; aspect-ratio: 3 / 2; }
+.sets-grid img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sets-grid .set-feature { grid-column: 1 / -1; }
+.sets-grid .set-feature picture { aspect-ratio: 16 / 9; }
+.sets-grid figcaption { font-size: 13px; color: var(--grey, #a3a3a3); margin-top: 8px; }
+@media (max-width: 760px) {
+  .sets-grid { grid-template-columns: 1fr; gap: 12px; }
+  .sets-grid .set-feature picture { aspect-ratio: 3 / 2; }
+}
