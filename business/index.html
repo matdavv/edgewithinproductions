@@ -1228,6 +1228,7 @@
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/polish.css?v=21">
 <script>document.documentElement.classList.add('js');</script>
+<script src="/assets/js/track.js?v=1"></script>
 </head>
 <body>
 
@@ -1653,8 +1654,8 @@
     });
   });
 
-  const META_PIXEL_ID = '';
-  const PACKAGE_VALUES = { creator: 750, full: 1900, series: 7000, monthly: 9900, production: 2000, edit: 1200 };
+  const META_PIXEL_ID = window.EW_META_PIXEL_ID || '';
+  const PACKAGE_VALUES = { creator: 750, full: 1900, series: 7000, monthly: 9900, production: 2000, edit: 1400, remote: 500, remote10: 500, remote30: 1350 };
   const PACKAGE_OPTIONS = ['creator', 'full', 'series', 'monthly', 'production', 'edit', 'call', 'not-sure'];
 
   function initMetaPixel(id) {
@@ -1670,6 +1671,7 @@
   initMetaPixel(META_PIXEL_ID);
 
   function trackLead(pkg) {
+    if (window.ewTrack) ewTrack('generate_lead', { package: pkg || 'unknown', value: PACKAGE_VALUES[pkg], currency: 'AUD', page: location.pathname });
     if (typeof fbq !== 'function') return;
     const value = PACKAGE_VALUES[pkg];
     const payload = { content_name: 'production-inquiry', content_category: pkg || 'unknown' };
