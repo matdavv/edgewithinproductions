@@ -520,6 +520,9 @@
     border-radius: 8px;
   }
   .value-note strong { color: var(--gold); }
+  .also-title { text-align: center; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 48px 0 20px; }
+  .also-grid { margin-bottom: 8px; }
+  .also-grid .tier-list a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
   .value-note a { color: var(--gold); font-weight: 700; text-decoration: none; }
   .value-note a:hover { text-decoration: underline; }
 
@@ -1392,8 +1395,37 @@
         <a href="#book" class="btn-primary" data-package="monthly">Start a monthly plan</a>
       </div>
     </div>
-    <p class="value-note"><strong>Already record your own show? Edit only, A$1,400 per episode.</strong> Send me your files. I edit the full episode (multicam, colour graded, audio mastered) and cut 16 hook-first clips, with the first cut within 7 days. <a href="#inquire" data-package="edit">Enquire about edit only</a>.</p>
-    <p class="value-note"><strong>Production days from A$2,000.</strong> Multicam shoots on location for brand, corporate and travel work. Edits quoted per episode; gear hire at cost, travel quoted per job. <a href="#inquire" data-package="production">Enquire about a production day</a>.</p>
+    <h3 class="also-title">Also available</h3>
+    <div class="pricing-grid also-grid">
+      <div class="tier" id="edit-card">
+        <div class="tier-name">Edit only</div>
+        <div class="tier-price">A$1,400</div>
+        <div class="tier-period">per episode · you record, I edit</div>
+        <div class="tier-total">Already record your own show?</div>
+        <ul class="tier-list">
+          <li>Send me your camera and audio files</li>
+          <li>Multicam long-form edit, colour graded, audio mastered</li>
+          <li>16 hook-first clips</li>
+          <li>First cut within 7 days</li>
+          <li>Clips only? <a href="/remote-clips/">Remote clips from A$50 each</a></li>
+        </ul>
+        <a href="#inquire" class="btn-secondary" data-package="edit">Enquire about edit only</a>
+      </div>
+      <div class="tier" id="production-card">
+        <div class="tier-name">Production days</div>
+        <div class="tier-price">A$2,000</div>
+        <div class="tier-period">from, per day · on location</div>
+        <div class="tier-total">Brand, corporate and travel shoots</div>
+        <ul class="tier-list">
+          <li>Multicam 4K shoot at your venue or location</li>
+          <li>Cameras, lights and premium mics, run by me</li>
+          <li>Interviews, panels, events and brand stories</li>
+          <li>Edits quoted per episode or video</li>
+          <li>Gear hire at cost, travel quoted per job</li>
+        </ul>
+        <a href="#inquire" class="btn-secondary" data-package="production">Enquire about a production day</a>
+      </div>
+    </div>
     <p class="price-note">All prices in AUD. No GST (not GST-registered). On location means within 50km of Byron Bay. Beyond that I travel anywhere in Australia, with travel quoted per job.</p>
 
     <div class="reveal-more-wrap"><details class="reveal-more" id="addons-details">
