@@ -184,3 +184,8 @@ details.reveal-more > summary:hover { background: rgba(184,134,11,0.12); }
   .sets-grid { grid-template-columns: 1fr; gap: 12px; }
   .sets-grid .set-feature picture { aspect-ratio: 3 / 2; }
 }
+
+/* Mobile sticky bar: slides away while the hero buttons, booking section or footer are in view (polish.js) */
+.mobile-cta { transition: transform .25s ease, background-color .25s ease; }
+.mobile-cta.cta-hidden { transform: translateY(110%); pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .mobile-cta.cta-hidden { visibility: hidden; } }

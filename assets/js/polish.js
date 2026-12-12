@@ -13,6 +13,18 @@
   if (enq && /^#(inquire|inquireForm)$/.test(location.hash)) enq.open = true;
   if (enq && /[?&]package=/.test(location.search)) enq.open = true;
 
+  // Mobile sticky bar: tuck it away while the hero buttons, the booking section or the footer
+  // are on screen, so it never covers the buttons or form it duplicates. Without JS it stays as before.
+  var cta = document.querySelector('.mobile-cta');
+  if (cta && 'IntersectionObserver' in window) {
+    var seen = new Set();
+    var cio = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+      cta.classList.toggle('cta-hidden', seen.size > 0);
+    }, { threshold: 0 });
+    document.querySelectorAll('.hero .hero-btns, #book, footer').forEach(function(el){ cio.observe(el); });
+  }
+
   // Lazy photos: start fetching once the page has loaded, so no section is ever left blank
   function warm(){ document.querySelectorAll('img[loading="lazy"]').forEach(function(i){ i.loading = 'eager'; }); }
   window.addEventListener('load', function(){ (window.requestIdleCallback || function(f){ setTimeout(f, 300); })(warm); });
