@@ -197,3 +197,7 @@ details.reveal-more > summary:hover { background: rgba(184,134,11,0.12); }
 .hero .hero-btns .btn-secondary:hover { color: #fff; border-color: var(--gold); background: rgba(184,134,11,0.14); }
 /* Home hero: one gold button, one outline, packages as a plain link */
 .hero-call-note .hero-more { white-space: nowrap; margin-left: 4px; }
+/* Business: the enquiry form is its own clearly titled block, always open, not hidden behind a toggle */
+.form-card .enquiry-block { margin-top: 32px; padding-top: 28px; border-top: 1px solid rgba(26,23,18,0.14); }
+.form-card .enquiry-title { font-family: var(--serif); color: #1A1712; text-align: center; margin: 0 0 6px; font-size: var(--fs-xl) !important; }
+.form-card .enquiry-sub { font-family: var(--sans); color: #4A443B; text-align: center; font-size: var(--fs-s); margin: 0 0 22px; }
