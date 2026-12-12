@@ -1181,6 +1181,29 @@
   .case .client-card .client-meta { font-size: 16px; }
   .case .client-card li { font-size: 18px; }
   .case .client-result { font-size: 18px; }
+  /* Case study, expanded (Dec 2026) */
+  .case-lead { font-family: var(--sans); font-size: 18px; line-height: 1.6; color: #d6d6d6; text-align: center; margin: 0 auto 32px; }
+  .case-h2 { font-size: 28px; text-align: center; margin: 44px 0 18px; }
+  .s-vquote { margin: 0 auto; }
+  .s-vquote-line { font-family: var(--serif); font-size: 24px; line-height: 1.4; text-align: center; margin: 0 0 16px; }
+  .s-vquote-line::before { content: '\201C'; color: var(--gold); }
+  .s-vquote-line::after { content: '\201D'; color: var(--gold); }
+  .s-vquote-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; border: 1px solid rgba(184,134,11,0.35); background: #000; }
+  .s-vquote-frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .s-vquote figcaption, .case-quote figcaption { text-align: center; margin-top: 12px; display: flex; flex-direction: column; gap: 2px; font-family: var(--sans); }
+  .t-name { color: var(--white); font-weight: 700; }
+  .t-role { color: var(--gold); font-size: 14px; }
+  .case-clip { max-width: 260px; margin: 0 auto; }
+  .case-clip-frame { position: relative; aspect-ratio: 9 / 16; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); background: #000; }
+  .case-clip video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .case-clip figcaption { font-family: var(--sans); font-size: 14px; color: var(--grey); text-align: center; margin-top: 8px; }
+  .case-clip figcaption strong { color: var(--white); }
+  .case-quote { margin: 40px 0 0; padding: 28px 26px; border: 1px solid rgba(184,134,11,0.35); border-radius: 12px; }
+  .case-quote blockquote { font-family: var(--serif); font-size: 20px; line-height: 1.6; margin: 0; }
+  .case-note { font-family: var(--sans); font-size: 14px; color: #a8a8a8; text-align: center; margin-top: 22px; }
+  .case-cta { text-align: center; margin-top: 12px; }
+  .case-cta p { margin-top: 14px; font-family: var(--sans); }
+  .case-cta p a { color: var(--gold); }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -1204,10 +1227,20 @@
   </ul>
 </nav>
 <main id="main" class="case">
-  <h1>First client, start to finish</h1>
+  <h1>InBluem, start to finish</h1>
+  <p class="case-lead">Montana Lower wanted to start a podcast but never had the time to make it happen. I handled the whole thing, from the shoot to getting the show live.</p>
+
+  <figure class="s-vquote">
+    <p class="s-vquote-line">I didn't have time to do a podcast before. I always have time for Mat.</p>
+    <div class="s-vquote-frame">
+      <video src="/assets/testimonials/inbluem-montana-cooper.mp4?v=2" poster="/assets/testimonials/inbluem-montana-cooper.webp" preload="none" playsinline controls controlslist="nodownload" width="1920" height="1080" aria-label="Video testimonial from Montana Lower and Cooper of InBluem, with captions"></video>
+    </div>
+    <figcaption><span class="t-name">Montana Lower and Cooper</span><span class="t-role">InBluem</span></figcaption>
+  </figure>
+
+  <h2 class="case-h2">What I did</h2>
   <div class="client-grid client-grid--single">
     <div class="client-card">
-      <h3>Montana Lower, InBluem</h3>
       <ul>
         <li>Travel to location and outdoor shoot</li>
         <li>Optional breathwork and guidance before recording</li>
@@ -1218,6 +1251,27 @@
       </ul>
       <p class="client-result">Result: the show went live on Spotify and Apple with clips ready to post. The Matriarchy clip has reached 75K views.</p>
     </div>
+  </div>
+
+  <h2 class="case-h2">One of the clips</h2>
+  <figure class="case-clip">
+    <div class="case-clip-frame">
+      <video src="/assets/reels/web/matriarchy.mp4" poster="/assets/reels/matriarchy.webp" preload="none" playsinline controls controlslist="nodownload" width="720" height="1280" aria-label="Clip: Matriarchy, from the InBluem podcast"></video>
+    </div>
+    <figcaption><strong>Matriarchy</strong> · 75K views</figcaption>
+  </figure>
+
+  <figure class="case-quote">
+    <blockquote>&ldquo;Working with Mat has given me the support and guidance I have needed to bring a dream to life. He was respectful and inspiring of my unique vision and made me feel more confident. Eternally grateful and keen to continue creating together!&rdquo;</blockquote>
+    <figcaption><span class="t-name">Montana Lower</span><span class="t-role">InBluem</span></figcaption>
+  </figure>
+
+  <p class="case-note">Good to know: InBluem is also a partner of my own show, Edge Within.</p>
+
+  <div class="case-cta">
+    <h2 class="case-h2">Want the same for your show?</h2>
+    <a href="https://calendly.com/mjdaavenport/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Book a free 30 minute call</a>
+    <p><a href="/#paths">See packages &rarr;</a></p>
   </div>
 </main>
 

@@ -1290,7 +1290,17 @@
   .t-role { font-family: var(--sans); font-size: 16px; line-height: 1.45; color: var(--gold); }
   .testimonial-card .case-link--card { margin-top: 12px; }
   @media (max-width: 860px) { .testimonial-card, .s-quote { height: auto; } .testimonial-card blockquote, .s-quote blockquote { font-size: 18px !important; } }
-  .hero-call-note { margin: 12px 0 0; font-size: 14px; line-height: 1.5; opacity: .8; max-width: 420px; }
+  .hero-call-note { margin: 14px auto 0; font-size: 16px; line-height: 1.5; max-width: 600px; text-align: center; color: #cfcfcf; }
+  .hero-call-note a { color: var(--gold); font-weight: 700; }
+  .s-stats-note { font-family: var(--sans); font-size: 14px; color: #a8a8a8; text-align: center; margin: 12px 0 0; }
+  .s-stats-note a { color: var(--gold); }
+  .reel-tag--own { border-color: rgba(255,255,255,0.35); color: #cfcfcf; }
+  .reel-play { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 14%; background: transparent; border: 0; cursor: pointer; padding: 0; }
+  .reel-play span { width: 56px; height: 56px; border-radius: 50%; background: rgba(10,10,10,0.72); border: 1px solid rgba(184,134,11,0.7); display: flex; align-items: center; justify-content: center; }
+  .reel-play span::after { content: ''; margin-left: 4px; border-left: 16px solid var(--gold); border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+  .reel-play:focus-visible span { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .reels-section { scroll-margin-bottom: 70px; }
+  @media (max-width: 860px) { .reels-section { padding-bottom: 72px !important; } }
   /* Video testimonial (Nov 2026): InBluem, Montana Lower and Cooper */
   .s-vquote { margin: 0 auto 22px; max-width: 900px; }
   .s-vquote-line { font-family: var(--serif); font-size: 26px; line-height: 1.4; text-align: center; margin: 0 0 16px; }
@@ -1372,14 +1382,14 @@
       <div class="s-stat"><b data-stat="views">7.1M</b><span>Reels views since Jan 2026</span></div>
       <div class="s-stat"><b>$0</b><span>spent on ads</span></div>
     </div>
+    <p class="s-stats-note">Numbers from my own show, <a href="https://edgewithinpodcast.com/" target="_blank" rel="noopener">Edge Within</a>, built with the same setup I bring to your shoot.</p>
   </div>
 </section>
 
 <section class="section reels-section" id="clips">
   <div class="section-header center">
     <h2>Clips like these, from every shoot.</h2>
-    <p class="hook-note">Hook-first means each clip opens on the line that makes people stop scrolling.</p>
-  </div>
+    <p class="hook-note">Hook-first means each clip opens on the line that makes people stop scrolling. Four are from my own show, one from a client.</p>
   </div>
   <div class="reels-row" role="list">
       <figure class="reel" role="listitem">
@@ -1387,14 +1397,14 @@
           <video src="assets/reels/web/ocean.mp4" poster="assets/reels/ocean.webp" preload="none" playsinline controls controlslist="nodownload" width="720" height="1280" aria-label="Clip: 15 Years Living On The Ocean"></video>
           <span class="reel-views">1.5M views</span>
         </div>
-        <figcaption>15 Years Living On The Ocean</figcaption>
+        <figcaption>15 Years Living On The Ocean <span class="reel-tag reel-tag--own">My show</span></figcaption>
       </figure>
       <figure class="reel" role="listitem">
         <div class="reel-frame">
           <video src="assets/reels/web/whatisforyou.mp4" poster="assets/reels/whatisforyou.webp" preload="none" playsinline controls controlslist="nodownload" width="720" height="1280" aria-label="Clip: What is for you with Billy Otto"></video>
           <span class="reel-views">1.3M views</span>
         </div>
-        <figcaption><strong>Billy Otto</strong> · What Is For You</figcaption>
+        <figcaption><strong>Billy Otto</strong> · What Is For You <span class="reel-tag reel-tag--own">My show</span></figcaption>
       </figure>
       <figure class="reel" role="listitem">
         <div class="reel-frame">
@@ -1408,14 +1418,14 @@
           <video src="assets/reels/web/imnotadog.mp4" poster="assets/reels/imnotadog.webp" preload="none" playsinline controls controlslist="nodownload" width="720" height="1280" aria-label="Clip: I’m Not A Dog with Montana Lower"></video>
           <span class="reel-views">212K views</span>
         </div>
-        <figcaption><strong>Montana Lower</strong> · I’m Not A Dog</figcaption>
+        <figcaption><strong>Montana Lower</strong> · I’m Not A Dog <span class="reel-tag reel-tag--own">My show</span></figcaption>
       </figure>
       <figure class="reel" role="listitem">
         <div class="reel-frame">
           <video src="assets/reels/web/mencrying.mp4" poster="assets/reels/mencrying.webp" preload="none" playsinline controls controlslist="nodownload" width="720" height="1280" aria-label="Clip: Men Crying with Tom Horne"></video>
           <span class="reel-views">130K views</span>
         </div>
-        <figcaption><strong>Tom Horne</strong> · Men Crying</figcaption>
+        <figcaption><strong>Tom Horne</strong> · Men Crying <span class="reel-tag reel-tag--own">My show</span></figcaption>
       </figure>
   </div>
   <p class="reels-more"></p>
@@ -1508,7 +1518,6 @@
   <div class="s-wrap">
     <h2>Book a time</h2>
     <p class="s-lead">Pick a time for a free 30 minute call.</p>
-    <div class="s-btns s-book-btn s-book-desktop"><a href="https://calendly.com/mjdaavenport/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Book a free 30 min call</a></div>
     <div class="cal-mobile">
         <a class="btn-primary" href="https://calendly.com/mjdaavenport/podcast-production-chat" target="_blank" rel="noopener">Pick a time</a>
         <p>Opens Calendly in a new tab. Free 30 minute call.</p>
@@ -1736,6 +1745,16 @@
   });
 </script>
 <script>
+  // Clips row: clean poster with a play button; native controls appear once playing
+  document.querySelectorAll('.reel video').forEach(v => {
+    v.removeAttribute('controls');
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'reel-play';
+    b.setAttribute('aria-label', 'Play ' + (v.getAttribute('aria-label') || 'clip'));
+    b.innerHTML = '<span aria-hidden="true"></span>';
+    b.addEventListener('click', () => { v.setAttribute('controls', ''); b.remove(); v.play(); });
+    v.parentNode.appendChild(b);
+  });
   // Clips row: only one reel plays at a time
   document.querySelectorAll('.reel video').forEach(v => v.addEventListener('play', () => {
     document.querySelectorAll('.reel video').forEach(o => { if (o !== v) o.pause(); });
