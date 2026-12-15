@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Podcast Production · Mobile Studio, Byron Bay &amp; Northern Rivers · Edge Within</title>
-<meta name="description" content="Done-for-you video podcast production. I bring 4K cameras, lights and mics to you, then edit and cut clips. Studio Session from A$750, Full Production A$1,900. Northern Rivers, NSW.">
+<meta name="description" content="Done-for-you video podcast production. I bring 4K cameras, lights and mics to you, then edit and cut clips. Clip Session A$995, Full Production A$1,900. Northern Rivers, NSW.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Edge Within">
 <meta property="og:title" content="Podcast production · I bring the studio to you">
-<meta property="og:description" content="4K cameras, lighting and mics on site. Clips from A$750, or a fully edited episode with 8 clips from A$1,900. Northern Rivers, NSW.">
+<meta property="og:description" content="4K cameras, lighting and mics on site. A filmed Clip Session with 8 clips for A$995, or a fully edited episode with 8 clips from A$1,900. Northern Rivers, NSW.">
 <meta property="og:image" content="https://edgewithinproductions.com/og-image.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -1333,7 +1333,7 @@
   "addressRegion": "NSW",
   "addressCountry": "AU"
  },
- "priceRange": "A$500 to A$3,300",
+ "priceRange": "A$500 to A$14,000",
  "sameAs": [
   "https://www.instagram.com/edgewithinpodcast/",
   "https://www.youtube.com/@EdgeWithinPodcast",
@@ -1434,21 +1434,34 @@
 <section class="s-sec" id="paths">
   <div class="s-wrap">
     <h2>Video podcast production in Byron Bay</h2>
-    <p class="s-kicker">Choose your path</p>
+    <p class="s-kicker">Pick what you need</p>
     <div class="s-paths">
+      <a class="s-card" href="/remote-clips/">
+        <h3>Clips</h3>
+        <p class="s-price">A$500</p>
+        <p>Send your own footage. 10 clips back, ready to post. Or 30 for A$1,350.</p>
+        <span class="s-go">See remote clips &rarr;</span>
+      </a>
       <a class="s-card" href="/creators/">
-        <h3>Creators</h3>
-        <p class="s-price">From A$750</p>
-        <p>One episode, 6 hook-first clips. Or send your own footage: A$50 a clip.</p>
-        <span class="s-go">See creator options &rarr;</span>
+        <h3>Clip Session</h3>
+        <p class="s-price">A$995</p>
+        <p>Filmed for short form only. One hour on camera, 8 clips. No full episode.</p>
+        <span class="s-go">See the Clip Session &rarr;</span>
       </a>
       <a class="s-card" href="/business/">
-        <h3>Business</h3>
-        <p class="s-price">From A$1,900</p>
-        <p>Each episode filmed, edited and cut into 8 clips. Book one, a series or a monthly plan.</p>
-        <span class="s-go">See business options &rarr;</span>
+        <h3>Full Production</h3>
+        <p class="s-price">A$1,900</p>
+        <p>Filmed on three 4K cameras, your whole episode edited, plus 8 clips.</p>
+        <span class="s-go">See Full Production &rarr;</span>
+      </a>
+      <a class="s-card" href="/business/#signature">
+        <h3>The Signature</h3>
+        <p class="s-price">From A$11,950</p>
+        <p>Your whole season, done for you. 4 episodes, 40 clips, published, with a launch plan.</p>
+        <span class="s-go">See The Signature &rarr;</span>
       </a>
     </div>
+    <p style="text-align:center;margin:18px 0 0;opacity:.8">Book monthly and save 10%.</p>
   </div>
 </section>
 
@@ -1540,7 +1553,7 @@
   <div class="s-wrap s-faq">
     <h2>Questions</h2>
     <details><summary>Where do you film?</summary><p>At my set, or your place. On location is free within 45 minutes&rsquo; drive of my set in the Northern Rivers. Further than that, travel is A$1 a km for the extra distance, there and back. Interstate or overnight trips are quoted per job.</p></details>
-    <details><summary>How do I pay?</summary><p>Every booking takes a 50% deposit to lock the shoot day, with the balance due when your files are ready to deliver. A Studio Session is paid in full once we&rsquo;ve agreed your date on a call, so there is nothing more to pay.</p></details>
+    <details><summary>How do I pay?</summary><p>Every booking takes a 50% deposit to lock the shoot day, with the balance due when your files are ready to deliver. A Clip Session is paid in full once we&rsquo;ve agreed your date on a call, so there is nothing more to pay.</p></details>
     <details><summary>How fast do I get it back?</summary><p>First cut within 7 days of recording.</p></details>
     <details><summary>Who owns the content?</summary><p>You do. Full ownership of the final content stays with you.</p></details>
     <details><summary>Can you interview me?</summary><p>Yes. I can host and bring the questions, so you just talk.</p></details>
@@ -1626,8 +1639,8 @@
   });
 
   const META_PIXEL_ID = window.EW_META_PIXEL_ID || '';
-  const PACKAGE_VALUES = { creator: 750, full: 1900, series: 7000, monthly: 9900, production: 2000, edit: 1400, remote: 500, remote10: 500, remote30: 1350 };
-  const PACKAGE_OPTIONS = ['creator', 'full', 'series', 'monthly', 'production', 'edit', 'call', 'not-sure'];
+  const PACKAGE_VALUES = { creator: 995, full: 1900, signature: 11950, series: 7000, monthly: 9900, production: 2000, edit: 995, remote: 500, remote10: 500, remote30: 1350 };
+  const PACKAGE_OPTIONS = ['creator', 'full', 'signature', 'series', 'monthly', 'production', 'edit', 'call', 'not-sure'];
 
   function initMetaPixel(id) {
     if (!id || window.fbq) return;
