@@ -17,7 +17,7 @@
 @media (max-width: 760px) { :root { --sec: 64px; } }
 
 body { font-family: var(--sans); font-size: var(--fs-s); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-h1, h2, h3, .tier-price, .founding-price, blockquote.testimonial, .s-quote blockquote {
+h1, h2, h3, .tier-price, .founding-price {
   font-family: var(--serif); font-weight: 500; letter-spacing: -0.005em;
 }
 h1 { font-size: var(--fs-xxl) !important; line-height: 1.08 !important; }
@@ -25,7 +25,8 @@ h2 { font-size: clamp(30px, 3.4vw, 44px) !important; line-height: 1.12 !importan
 h3 { font-size: var(--fs-l) !important; line-height: 1.25; }
 .proof-strip h2, .form-header h2 { font-size: var(--fs-xl) !important; }
 footer h2 { font-size: var(--fs-xs) !important; }
-blockquote.testimonial, .s-quote blockquote { font-size: var(--fs-l) !important; line-height: 1.45 !important; }
+/* Testimonials: body font, upright, easy to read (Dec 2026) */
+blockquote.testimonial, .s-quote blockquote, .testimonial-card blockquote { font-family: var(--sans) !important; font-style: normal !important; font-weight: 400 !important; letter-spacing: 0; font-size: var(--fs-m) !important; line-height: 1.65 !important; }
 p, li { line-height: 1.65; }
 /* Card bullets and list text at least 16px */
 .tier li, .tier-features li, .tier ul li, .addons-list li, .monthly-card li, .s-path li, .biz-outcomes li, .outcome p, .biz-point p, .faq-a, .faq-a p { font-size: var(--fs-s) !important; }
