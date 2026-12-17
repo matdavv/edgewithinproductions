@@ -36,8 +36,8 @@ p, li { line-height: 1.65; }
 
 /* Gold used sparingly: buttons, prices, one accent per section (h2/h1 em). */
 .s-kicker, .s-about-sub, .t-name, .t-role, .testimonial-cite, .client-result, .hero-proof, .proof-metric .v, .case-link a, .proof-strip a, .form-dm a, .pill, .pill-loc, .value-note a, .price-note a, .hook-note, .hero-price-link, .addons-label, .addons-more summary, .faq-q, .faq-q span, .s-link, main a:not([class*="btn"]):not(.nav-cta):not(.cal-load):not(.mobile-cta) { color: var(--cream) !important; }
-main a:not([class*="btn"]):not(.nav-cta):not(.cal-load):not(.mobile-cta):not(.wordmark) { text-decoration: underline; text-decoration-color: rgba(237,230,218,0.35); text-underline-offset: 3px; }
-main a:not([class*="btn"]):hover { text-decoration-color: currentColor; }
+main a:not([class*="btn"]):not(.nav-cta):not(.cal-load):not(.mobile-cta):not(.wordmark):not(.s-card) { text-decoration: underline; text-decoration-color: rgba(237,230,218,0.35); text-underline-offset: 3px; }
+main a:not([class*="btn"]):not(.s-card):hover { text-decoration-color: currentColor; }
 .biz-outcomes li::before, .tier li::before { color: var(--muted) !important; }
 .testimonial-card::before, .s-quote::before { opacity: 0.22 !important; }
 .pill { border-color: var(--hair) !important; background: transparent !important; }

@@ -1245,6 +1245,12 @@
   .s-kicker { font-family: var(--sans); font-size: 18px; color: var(--gold); text-align: center; margin: -4px 0 28px; }
   .s-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
   .s-photos img { width: 100%; height: auto; border-radius: 14px; display: block; aspect-ratio: 3 / 4; object-fit: cover; }
+  .hero-loops { display: flex; justify-content: center; gap: 14px; margin: 30px auto 8px; max-width: 560px; }
+  .hero-loop { position: relative; flex: 1 1 0; max-width: 170px; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; border: 1px solid #2a2a2a; background: #111; text-decoration: none !important; }
+  .hero-loop video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero-loop span { position: absolute; left: 8px; bottom: 8px; font-size: 12px; font-weight: 600; color: #fff; background: rgba(0,0,0,.6); padding: 3px 8px; border-radius: 99px; }
+  .s-about .s-about-more { font-family: var(--sans); font-size: 18px; line-height: 1.6; color: #d8d8d8; margin-top: 14px; }
+  @media (max-width: 760px) { .hero-loops { gap: 8px; margin-top: 22px; } .hero-loop { border-radius: 10px; } .hero-loop span { font-size: 10px; left: 5px; bottom: 5px; padding: 2px 6px; } .s-about .s-about-more { font-size: 16px; } }
   .s-about .s-about-sub { font-family: var(--sans); font-size: 18px; color: var(--gold); margin-top: 10px; }
   .reel { list-style: none; }
   .case { max-width: 640px; margin: 0 auto; padding: 120px 22px 60px; }
@@ -1343,7 +1349,7 @@
 </script>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/polish.css?v=24">
+<link rel="stylesheet" href="/assets/css/polish.css?v=25">
 <script>document.documentElement.classList.add('js');</script>
 <script src="/assets/js/track.js?v=1"></script>
 </head>
@@ -1377,12 +1383,27 @@
     </div>
     <p class="hero-call-note">Leave with a free plan for your podcast or clips. <a href="#paths" class="hero-more">See packages</a></p>
     <p class="hero-from">Byron Bay &amp; Northern Rivers</p>
+    <div class="hero-loops" aria-label="Short previews of clips I've made">
+      <a href="#clips" class="hero-loop"><video src="assets/reels/loop/ocean.mp4" poster="assets/reels/ocean.webp" autoplay muted loop playsinline preload="metadata" width="360" height="640" aria-hidden="true"></video><span>1.5M views</span></a>
+      <a href="#clips" class="hero-loop"><video src="assets/reels/loop/whatisforyou.mp4" poster="assets/reels/whatisforyou.webp" autoplay muted loop playsinline preload="metadata" width="360" height="640" aria-hidden="true"></video><span>1.3M views</span></a>
+      <a href="#clips" class="hero-loop"><video src="assets/reels/loop/matriarchy.mp4" poster="assets/reels/matriarchy.webp" autoplay muted loop playsinline preload="metadata" width="360" height="640" aria-hidden="true"></video><span>Client · 75K views</span></a>
+    </div>
+    <script>if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('.hero-loop video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });</script>
     <div class="s-stats">
       <div class="s-stat"><b>27</b><span>episodes shipped</span></div>
       <div class="s-stat"><b data-stat="views">8.4M</b><span>Reels views since Jan 2026</span></div>
       <div class="s-stat"><b>$0</b><span>spent on ads</span></div>
     </div>
     <p class="s-stats-note">Numbers from my own show, <a href="https://edgewithinpodcast.com/" target="_blank" rel="noopener">Edge Within</a>, built with the same setup I bring to your shoot.</p>
+  </div>
+</section>
+
+<section class="s-sec" id="about">
+  <div class="s-wrap s-about">
+    <picture><source srcset="assets/img/mat-portrait.webp" type="image/webp"><img src="assets/img/mat-portrait.jpg" alt="Mat Davenport" width="220" height="220" loading="lazy" decoding="async"></picture>
+    <div><p>Hi, I'm Mat. I host the Edge Within podcast and produce video podcasts in 4K, at my set or your place. You just talk; I handle the rest.</p>
+    <p class="s-about-more">Before we roll, I take you through a short, simple breathing exercise to settle any nerves, so you sound like yourself, not like someone on camera. It's optional and costs nothing extra.</p>
+    <p class="s-about-sub">Edge Within is my podcast. Edge Within Productions makes yours.</p></div>
   </div>
 </section>
 
@@ -1484,21 +1505,13 @@
 <section class="s-sec" id="recent-sets">
   <div class="s-wrap">
     <h2>Recent sets</h2>
-    <p class="sets-lead">Every shoot is built in the client's own space. These are from the last few months.</p>
+    <p class="sets-lead">Every shoot is built around you, at my set or in your own space. These are from the last few months.</p>
     <div class="sets-grid">
       <figure class="set-shot set-feature"><picture><source type="image/webp" srcset="assets/img/bondi-set-wide-480.webp 480w, assets/img/bondi-set-wide-800.webp 800w, assets/img/bondi-set-wide-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 1100px"><img src="assets/img/bondi-set-wide.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="A podcast set in a Bondi apartment: two people at a table by floor-to-ceiling windows over the ocean, lit by two large softboxes, with cameras on tripods"></picture><figcaption>Bondi, Sydney: a full three-camera set in a client's living room</figcaption></figure>
       <figure class="set-shot"><picture><source type="image/webp" srcset="assets/img/bondi-host-guest-480.webp 480w, assets/img/bondi-host-guest-800.webp 800w, assets/img/bondi-host-guest-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/bondi-host-guest.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Host and guest talking at a dark timber table with the ocean behind them, a softbox overhead and a camera in the foreground"></picture><figcaption>Bondi: host and guest, ocean view</figcaption></figure>
       <figure class="set-shot"><picture><source type="image/webp" srcset="assets/img/bondi-framing-480.webp 480w, assets/img/bondi-framing-800.webp 800w, assets/img/bondi-framing-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/bondi-framing.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Mat framing a shot on a Blackmagic camera on a Miller tripod while a client watches"></picture><figcaption>Bondi: framing up before we roll</figcaption></figure>
       <figure class="set-shot"><picture><source type="image/webp" srcset="assets/img/indoor-bts-mat-480.webp 480w, assets/img/indoor-bts-mat-800.webp 800w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/indoor-bts-mat.jpg" width="1400" height="1050" loading="lazy" decoding="async" alt="Mat checking a camera at an indoor podcast set with a table, two mics, a softbox and a wood fire"></picture><figcaption>Home set, Northern Rivers</figcaption></figure>
     </div>
-  </div>
-</section>
-
-<section class="s-sec" id="about">
-  <div class="s-wrap s-about">
-    <picture><source srcset="assets/img/mat-portrait.webp" type="image/webp"><img src="assets/img/mat-portrait.jpg" alt="Mat Davenport" width="220" height="220" loading="lazy" decoding="async"></picture>
-    <div><p>Hi, I'm Mat. I host the Edge Within podcast and produce video podcasts in 4K, at my set or your place. You just talk; I handle the rest.</p>
-    <p class="s-about-sub">Edge Within is my podcast. Edge Within Productions makes yours.</p></div>
   </div>
 </section>
 
@@ -1520,7 +1533,7 @@
       </figure>
       <figure class="s-quote">
         <blockquote>&ldquo;Mat has supported and co-created at two of my house concerts and set up a mini podcast room during the night's festivities. He brings everything: his gear, his lighting, his whole setup. … He offers a few tiered options that fit my budget easily, and honestly, for the value he provides, it was the easiest yes I've made.&rdquo;</blockquote>
-        <figcaption><span class="t-name">Dan Ingram</span><span class="t-role">Musician, vocal coach, yoga and movement teacher, and community organiser</span></figcaption>
+        <figcaption><span class="t-name">Danny Ingram</span><span class="t-role">Musician, vocal coach, yoga and movement teacher, and community organiser</span></figcaption>
       </figure>
     </div>
     <p class="case-link"><a href="/inbluem/">Read how I produced InBluem, start to finish &rarr;</a></p>
