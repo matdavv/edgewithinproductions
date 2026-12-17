@@ -1258,6 +1258,12 @@
   .wall-go { font-size: 14px; color: var(--gold); margin-top: 6px; font-weight: 600; }
   @media (max-width: 900px) { .wall-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 560px) { .wall-grid { grid-template-columns: 1fr; } }
+  .s-hero.has-video { position: relative; overflow: hidden; background: #0D0D0D !important; }
+  .hero-media { position: absolute; inset: 0; z-index: 0; }
+  .hero-media video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,10,0.55) 0%, rgba(10,10,10,0.62) 45%, rgba(10,10,10,0.9) 80%, #0D0D0D 100%); }
+  .s-hero.has-video > .s-wrap { position: relative; z-index: 1; }
+  @media (max-width: 760px) { .hero-media::after { background: linear-gradient(180deg, rgba(10,10,10,0.7) 0%, rgba(10,10,10,0.74) 50%, rgba(10,10,10,0.92) 85%, #0D0D0D 100%); } }
   .hero-loops { display: flex; justify-content: center; gap: 14px; margin: 30px auto 8px; max-width: 560px; }
   .hero-loop { position: relative; flex: 1 1 0; max-width: 170px; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; border: 1px solid #2a2a2a; background: #111; text-decoration: none !important; }
   .hero-loop video { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -1387,7 +1393,21 @@
 
 <main id="main">
 
-<section class="hero s-hero" id="top">
+<section class="hero s-hero has-video" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <video id="heroVideo" muted loop playsinline preload="none" poster="/assets/hero/hero-poster-1600.webp"></video>
+  </div>
+  <script>
+  (function () {
+    var v = document.getElementById('heroVideo');
+    var phone = window.matchMedia('(max-width: 760px)').matches;
+    v.poster = phone ? '/assets/hero/hero-poster-phone.webp' : '/assets/hero/hero-poster-1600.webp';
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.src = phone ? '/assets/hero/hero-phone.mp4' : '/assets/hero/hero-desktop.mp4';
+    v.preload = 'auto';
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  })();
+  </script>
   <div class="s-wrap">
     <h1>I bring the studio.<br><em>You bring the story.</em></h1>
     <p class="s-lead">Video podcasts for Northern Rivers creators, and clips for podcasts anywhere in Australia.</p>
