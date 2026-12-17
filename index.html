@@ -1245,6 +1245,19 @@
   .s-kicker { font-family: var(--sans); font-size: 18px; color: var(--gold); text-align: center; margin: -4px 0 28px; }
   .s-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
   .s-photos img { width: 100%; height: auto; border-radius: 14px; display: block; aspect-ratio: 3 / 4; object-fit: cover; }
+  .s-card .s-place { font-size: 14px; color: #a8a8a8; margin: -4px 0 12px; }
+  .wall-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 26px; }
+  .wall-tile { margin: 0; background: #141414; border: 1px solid #2a2a2a; border-radius: 14px; overflow: hidden; }
+  .wall-tile a.wall-link { display: block; color: inherit; text-decoration: none !important; height: 100%; }
+  .wall-tile a.wall-link:hover { background: #181818; }
+  .wall-tile img { width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; display: block; }
+  .wall-tile figcaption { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px; }
+  .wall-label { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+  .wall-tile strong { font-family: var(--serif); font-size: 24px; font-weight: 500; color: #fff; }
+  .wall-line { font-size: 15px; line-height: 1.5; color: #cfcfcf; }
+  .wall-go { font-size: 14px; color: var(--gold); margin-top: 6px; font-weight: 600; }
+  @media (max-width: 900px) { .wall-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .wall-grid { grid-template-columns: 1fr; } }
   .hero-loops { display: flex; justify-content: center; gap: 14px; margin: 30px auto 8px; max-width: 560px; }
   .hero-loop { position: relative; flex: 1 1 0; max-width: 170px; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; border: 1px solid #2a2a2a; background: #111; text-decoration: none !important; }
   .hero-loop video { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -1366,6 +1379,7 @@
     <li><a href="/" aria-current="page">Home</a></li>
     <li><a href="/creators/">Creators</a></li>
     <li><a href="/business/">Business</a></li>
+    <li><a href="/remote-clips/">Remote clips</a></li>
     <li><a href="https://edgewithinpodcast.com/" target="_blank" rel="noopener" aria-label="The Show (opens in a new tab)">The Show <span aria-hidden="true">&#8599;</span></a></li>
     <li><a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="nav-cta">Book a call</a></li>
   </ul>
@@ -1379,7 +1393,7 @@
     <p class="s-lead">Video podcasts for Northern Rivers creators, and clips for podcasts anywhere in Australia.</p>
     <div class="hero-btns">
       <a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Book a free 30 minute call</a>
-      <a href="/remote-clips/" class="btn-secondary">Remote clips from A$50</a>
+      <a href="/remote-clips/" class="btn-secondary">Remote clips · 10 for A$500</a>
     </div>
     <p class="hero-call-note">Leave with a free plan for your podcast or clips. <a href="#paths" class="hero-more">See packages</a></p>
     <p class="hero-from">Byron Bay &amp; Northern Rivers</p>
@@ -1466,12 +1480,14 @@
       <a class="s-card" href="/creators/">
         <h3>Clip Session</h3>
         <p class="s-price">A$995</p>
+        <p class="s-place">At my set. A$1,295 at your place.</p>
         <p>You bring what you want to say, and I guide how you say it so each clip lands. One hour on camera, 8 clips. No full episode.</p>
         <span class="s-go">See the Clip Session &rarr;</span>
       </a>
       <a class="s-card" href="/business/">
         <h3>Full Production</h3>
         <p class="s-price">A$1,900</p>
+        <p class="s-place">At my set. A$2,200 at your place.</p>
         <p>Filmed on three 4K cameras, your whole episode edited, plus 8 clips.</p>
         <span class="s-go">See Full Production &rarr;</span>
       </a>
@@ -1504,13 +1520,29 @@
 
 <section class="s-sec" id="recent-sets">
   <div class="s-wrap">
-    <h2>Recent sets</h2>
-    <p class="sets-lead">Every shoot is built around you, at my set or in your own space. These are from the last few months.</p>
-    <div class="sets-grid">
-      <figure class="set-shot set-feature"><picture><source type="image/webp" srcset="assets/img/bondi-set-wide-480.webp 480w, assets/img/bondi-set-wide-800.webp 800w, assets/img/bondi-set-wide-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 1100px"><img src="assets/img/bondi-set-wide.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="A podcast set in a Bondi apartment: two people at a table by floor-to-ceiling windows over the ocean, lit by two large softboxes, with cameras on tripods"></picture><figcaption>Bondi, Sydney: a full three-camera set in a client's living room</figcaption></figure>
-      <figure class="set-shot"><picture><source type="image/webp" srcset="assets/img/bondi-host-guest-480.webp 480w, assets/img/bondi-host-guest-800.webp 800w, assets/img/bondi-host-guest-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/bondi-host-guest.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Host and guest talking at a dark timber table with the ocean behind them, a softbox overhead and a camera in the foreground"></picture><figcaption>Bondi: host and guest, ocean view</figcaption></figure>
-      <figure class="set-shot"><picture><source type="image/webp" srcset="assets/img/bondi-framing-480.webp 480w, assets/img/bondi-framing-800.webp 800w, assets/img/bondi-framing-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/bondi-framing.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Mat framing a shot on a Blackmagic camera on a Miller tripod while a client watches"></picture><figcaption>Bondi: framing up before we roll</figcaption></figure>
-      <figure class="set-shot"><picture><source type="image/webp" srcset="assets/img/indoor-bts-mat-480.webp 480w, assets/img/indoor-bts-mat-800.webp 800w" sizes="(max-width: 760px) 100vw, 380px"><img src="assets/img/indoor-bts-mat.jpg" width="1400" height="1050" loading="lazy" decoding="async" alt="Mat checking a camera at an indoor podcast set with a table, two mics, a softbox and a wood fire"></picture><figcaption>Home set, Northern Rivers</figcaption></figure>
+    <h2>Sets I&rsquo;ve built, shows I&rsquo;ve made</h2>
+    <p class="sets-lead">Every shoot is built around you, at my set or in your own space.</p>
+    <div class="wall-grid">
+      <figure class="wall-tile"><a class="wall-link" href="/inbluem/">
+        <picture><source type="image/webp" srcset="assets/img/hero-bamboo-set-800.webp"><img src="assets/img/hero-bamboo-set.jpg" width="800" height="600" loading="lazy" decoding="async" alt="The InBluem podcast set outdoors among bamboo, with cameras and lights" style="object-position:center"></picture>
+        <figcaption><span class="wall-label">Client &middot; full show</span><strong>InBluem</strong><span class="wall-line">Outdoor shoot, full edit, clips, and the show set up on Spotify and Apple. 75K views on the Matriarchy clip.</span><span class="wall-go">Read the case study &rarr;</span></figcaption></a>
+      </figure>
+      <figure class="wall-tile"><a class="wall-link" href="https://edgewithinpodcast.com/episodes/23-the-gathering-of-men-part-1/" target="_blank" rel="noopener">
+        <picture><source type="image/webp" srcset="assets/img/tgom-800.webp"><img src="assets/img/tgom.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Men from The Gathering of Men in matching tees at the mics, recorded on site for Edge Within" style="object-position:center"></picture>
+        <figcaption><span class="wall-label">Event &middot; two episodes</span><strong>The Gathering of Men</strong><span class="wall-line">Many voices recorded on site at a men&rsquo;s gathering, cut into two feature-length episodes.</span><span class="wall-go">See the episodes &rarr;</span></figcaption></a>
+      </figure>
+      <figure class="wall-tile">
+        <picture><source type="image/webp" srcset="assets/img/danny-house-concert-800.webp"><img src="assets/img/danny-house-concert.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Danny Ingram in the pop-up podcast room at one of his house concerts, with plants and draped fabric behind him" style="object-position:center"></picture>
+        <figcaption><span class="wall-label">Client &middot; live events</span><strong>Danny Ingram</strong><span class="wall-line">A pop-up podcast room at two of his house concerts, with the full kit brought in.</span></figcaption>
+      </figure>
+      <figure class="wall-tile">
+        <picture><source type="image/webp" srcset="assets/img/bondi-set-wide-800.webp"><img src="assets/img/bondi-set-wide.jpg" width="800" height="600" loading="lazy" decoding="async" alt="A podcast set in a Bondi apartment: two people at a table by floor-to-ceiling windows over the ocean, lit by two large softboxes" style="object-position:center"></picture>
+        <figcaption><span class="wall-label">Client &middot; on location</span><strong>Private client, Bondi</strong><span class="wall-line">A three-camera set built in a client&rsquo;s living room, host and guest by the ocean.</span></figcaption>
+      </figure>
+      <figure class="wall-tile"><a class="wall-link" href="https://edgewithinpodcast.com/" target="_blank" rel="noopener">
+        <picture><source type="image/webp" srcset="assets/img/indoor-bts-mat-800.webp"><img src="assets/img/indoor-bts-mat.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Mat checking a camera at his indoor podcast set with a table, two mics, a softbox and a wood fire" style="object-position:center"></picture>
+        <figcaption><span class="wall-label">My own show</span><strong>Edge Within</strong><span class="wall-line">27 episodes, 8.4M Reels views, $0 on ads.</span><span class="wall-go">Visit the show &rarr;</span></figcaption></a>
+      </figure>
     </div>
   </div>
 </section>
