@@ -1395,15 +1395,15 @@
 
 <section class="hero s-hero has-video" id="top">
   <div class="hero-media" aria-hidden="true">
-    <video id="heroVideo" muted loop playsinline preload="none" poster="/assets/hero/hero-poster-1600.webp"></video>
+    <video id="heroVideo" muted loop playsinline preload="none" poster="/assets/hero/hero-poster-1600.webp?v=2"></video>
   </div>
   <script>
   (function () {
     var v = document.getElementById('heroVideo');
     var phone = window.matchMedia('(max-width: 760px)').matches;
-    v.poster = phone ? '/assets/hero/hero-poster-phone.webp' : '/assets/hero/hero-poster-1600.webp';
+    v.poster = phone ? '/assets/hero/hero-poster-phone.webp?v=2' : '/assets/hero/hero-poster-1600.webp?v=2';
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    v.src = phone ? '/assets/hero/hero-phone.mp4' : '/assets/hero/hero-desktop.mp4';
+    v.src = phone ? '/assets/hero/hero-phone.mp4?v=2' : '/assets/hero/hero-desktop.mp4?v=2';
     v.preload = 'auto';
     var p = v.play(); if (p && p.catch) p.catch(function () {});
   })();
