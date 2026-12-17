@@ -1242,6 +1242,18 @@
   .vo-steps li::before{content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font-size:12px;font-weight:700;display:grid;place-items:center;transform:translateY(-2px);}
   .vo-steps b{color:#fff;font-weight:600;margin-right:4px;}
   .vo-price{font-size:34px;font-weight:700;color:#fff;margin-bottom:14px;line-height:1;}
+  .t-stack{grid-template-columns:1fr;max-width:900px;}
+  .t-has-video{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:center;}
+  @media (max-width:700px){.t-has-video{grid-template-columns:1fr;}}
+  .t-wide{grid-template-columns:1fr;}
+  .t-wide .t-video{max-width:100%;}
+  .t-wide .t-video video{aspect-ratio:16/9;}
+  .t-video{max-width:240px;width:100%;margin:0 auto;border-radius:12px;overflow:hidden;border:1px solid rgba(184,134,11,.35);}
+  .t-wide .t-video{max-width:100%;}
+  .t-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#000;}
+  .t-wide .t-video video{aspect-ratio:16/9;}
+  .t-stack{width:100%;}
+  .t-has-video > *{min-width:0;}
   .vo-place{font-size:14px;color:#a8a8a8;margin:-6px 0 14px;}
   .vo-price small{font-size:14px;font-weight:400;color:#888;margin-right:4px;}
   .vo-card .btn-primary,.vo-card .btn-secondary{display:block;text-align:center;text-transform:uppercase;letter-spacing:.04em;}
@@ -1309,17 +1321,23 @@
   <h2>Why a podcast, <em>why now</em></h2>
   <p>Your customers are drowning in AI-written posts. They can't tell what's real any more, so they buy from people they trust. A podcast is the fastest way to let them hear you think, without writing a single post or selling to them.</p>
 </div>
-<div class="testimonial-pair">
-  <!-- Testimonial: Montana Lower (InBluem), approved by Mat 29 Sep 2026. -->
-  <figure class="testimonial-card testimonial-card--hero">
+<div class="testimonial-pair t-stack">
+  <!-- Testimonial: Montana Lower (InBluem), approved by Mat 29 Sep 2026. Video: Montana and Cooper, InBluem. -->
+  <figure class="testimonial-card testimonial-card--hero t-has-video t-wide">
+    <div class="t-video"><video src="/assets/testimonials/inbluem-montana-cooper.mp4?v=2" poster="/assets/testimonials/inbluem-montana-cooper.webp" preload="none" playsinline controls controlslist="nodownload" width="1280" height="720" aria-label="Video testimonial from Montana and Cooper, InBluem"></video></div>
+    <div class="t-text">
     <blockquote class="testimonial">&ldquo;I have found creating a podcast has allowed me to have conversations about my business and create meaningful ‘content’ in a way that doesn’t exhaust me. It’s engaging for my community and allows me to speak about our ethos without having to ‘sell to them’.&rdquo;</blockquote>
     <figcaption class="testimonial-cite"><span class="t-name">Montana Lower</span><span class="t-role">InBluem</span></figcaption>
     <p class="case-link case-link--card"><a href="/inbluem/">Read how I produced InBluem, start to finish &rarr;</a></p>
+    </div>
   </figure>
-  <!-- Testimonial: Danny Ingram, approved by Mat 23 Oct 2026 (exact words, whole sentences). -->
-  <figure class="testimonial-card testimonial-card--hero">
+  <!-- Testimonial: Danny Ingram, approved by Mat 23 Oct 2026 (exact words, whole sentences). Video added 18 Dec 2026. -->
+  <figure class="testimonial-card testimonial-card--hero t-has-video">
+    <div class="t-video"><video src="/assets/reels/web/danny-testimonial.mp4" poster="/assets/reels/danny-testimonial.webp" preload="none" playsinline controls controlslist="nodownload" width="720" height="1280" aria-label="Video testimonial from Danny Ingram"></video></div>
+    <div class="t-text">
     <blockquote class="testimonial">&ldquo;Mat has supported and co-created at two of my house concerts and set up a mini podcast room during the night's festivities. He brings everything: his gear, his lighting, his whole setup. … He offers a few tiered options that fit my budget easily, and honestly, for the value he provides, it was the easiest yes I've made.&rdquo;</blockquote>
     <figcaption class="testimonial-cite"><span class="t-name">Danny Ingram</span><span class="t-role">Musician, vocal coach, yoga and movement teacher, and community organiser</span></figcaption>
+    </div>
   </figure>
 </div>
 <div class="biz-combined">
@@ -1666,7 +1684,7 @@
   <p class="footer-abn">&copy; 2026 Edge Within Productions <span class="fsep" aria-hidden="true">&middot;</span> <span class="nowrap">ABN 80 950 408 759</span> <span class="fsep" aria-hidden="true">&middot;</span> <a href="mailto:mat@edgewithinproductions.com">mat@edgewithinproductions.com</a> <span class="fsep" aria-hidden="true">&middot;</span> <span class="footer-legal"><a href="/terms/">Terms</a> <a href="/privacy/">Privacy</a></span></p>
 </footer>
 
-<a href="#book" class="mobile-cta">Book a free 30 min call</a>
+<a href="#book" class="mobile-cta">Book a free 30 minute call</a>
 
 <script>
   const hamburger = document.getElementById('hamburger');
