@@ -14,7 +14,7 @@
  *   generate_lead  someone sent the enquiry form (pages call ewTrack for this)
  */
 (function () {
-  var GA4_ID = '';
+  var GA4_ID = 'G-6M61XV2Y5R';
   var META_PIXEL_ID = '';
 
   window.EW_META_PIXEL_ID = META_PIXEL_ID;
