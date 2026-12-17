@@ -15,7 +15,7 @@
  */
 (function () {
   var GA4_ID = 'G-6M61XV2Y5R';
-  var META_PIXEL_ID = '';
+  var META_PIXEL_ID = '29479939528353702';
 
   window.EW_META_PIXEL_ID = META_PIXEL_ID;
 
