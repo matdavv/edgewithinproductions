@@ -1226,6 +1226,42 @@
   .testimonial-card .case-link--card { margin-top: 12px; }
   @media (max-width: 860px) { .testimonial-card, .s-quote { height: auto; } .testimonial-card blockquote, .s-quote blockquote { font-size: 18px !important; } }
   .hero-call-note { margin: 12px 0 0; font-size: 14px; line-height: 1.5; opacity: .8; max-width: 420px; }
+  /* visual offers */
+  .vo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:10px auto 18px;}
+  .vo-card{background:#111;border:1px solid #242424;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;}
+  .vo-card.vo-feat{border:2px solid var(--gold);box-shadow:0 10px 40px rgba(184,134,11,.18);}
+  .vo-img{height:190px;background-size:cover;background-position:center;position:relative;}
+  .vo-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,#111 100%);}
+  .vo-tag{position:absolute;top:14px;left:14px;z-index:1;background:var(--gold);color:#0A0A0A;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:20px;}
+  .vo-body{padding:4px 24px 24px;display:flex;flex-direction:column;flex:1;}
+  .vo-name{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .vo-card h3{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.1;color:#fff;margin-bottom:18px;}
+  .vo-card h3 em{color:var(--gold);font-style:italic;}
+  .vo-steps{list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:10px;margin:0 0 20px;padding:0;flex:1;}
+  .vo-steps li{counter-increment:s;display:flex;align-items:baseline;gap:10px;font-size:15px;color:#b0b0b0;}
+  .vo-steps li::before{content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font-size:12px;font-weight:700;display:grid;place-items:center;transform:translateY(-2px);}
+  .vo-steps b{color:#fff;font-weight:600;margin-right:4px;}
+  .vo-price{font-size:34px;font-weight:700;color:#fff;margin-bottom:14px;line-height:1;}
+  .vo-price small{font-size:14px;font-weight:400;color:#888;margin-right:4px;}
+  .vo-card .btn-primary,.vo-card .btn-secondary{display:block;text-align:center;text-transform:uppercase;letter-spacing:.04em;}
+  .vo-card .btn-secondary{color:#fff;border-color:#555;}
+  .vo-more{margin-top:14px;font-size:14px;color:#b0b0b0;}
+  .vo-more summary{cursor:pointer;color:#ddd;font-weight:600;list-style:none;}
+  .vo-more summary::after{content:' +';color:var(--gold);}
+  .vo-more[open] summary::after{content:' \2212';}
+  .vo-more .tier-list{margin:12px 0 8px;}
+  .vo-more .tier-list li{color:#b0b0b0;}
+  .vo-more .pay-note{color:#888;font-size:13px;}
+  .vo-extras summary{cursor:pointer;}
+  @media (max-width:900px){.vo-grid{grid-template-columns:1fr;max-width:460px;}}
+  .vo-also{max-width:1080px;margin:0 auto 18px;display:flex;flex-direction:column;gap:12px;}
+  .vo-row{display:grid;grid-template-columns:1fr auto 160px;gap:20px;align-items:center;background:#111;border:1px solid #242424;border-radius:14px;padding:18px 24px;}
+  .vo-row p{color:#b0b0b0;font-size:15px;margin:0;}
+  .vo-row .vo-name{margin-bottom:4px;}
+  .vo-row-price{font-size:24px;font-weight:700;color:#fff;white-space:nowrap;}
+  .vo-row-price small{font-size:13px;font-weight:400;color:#888;}
+  .vo-row .btn-secondary{text-align:center;color:#fff;border-color:#555;text-transform:uppercase;letter-spacing:.04em;}
+  @media (max-width:700px){.vo-row{grid-template-columns:1fr;gap:10px;}}
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -1345,15 +1381,18 @@
     <div class="section-header center">
       <div class="eyebrow">For businesses</div>
       <h2>A show your brand can run on.</h2>
-      <p>Book one session to prove it, then commit to a season. Every booking takes a 50% deposit, with the balance due when your files are ready. Book monthly and save 10%.</p>
+      <p>Start with one session to prove it. Go bigger when it works.</p>
     </div>
-    <div class="pricing-grid">
-      <div class="tier">
-        <div class="tier-name">Clip Session</div>
-        <div class="tier-price">A$995</div>
-        <div class="tier-period">at my set · A$1,295 on location</div>
-        <div class="tier-total">Your ideas, guided on camera, for short form</div>
-        <ul class="tier-list">
+    <div class="vo-grid">
+      <article class="vo-card">
+        <div class="vo-img" style="background-image:url('/assets/img/garden-shoot-800.webp')"></div>
+        <div class="vo-body">
+          <div class="vo-name">Clip Session</div>
+          <h3>Your ideas, <em>made to stop the scroll.</em></h3>
+          <ol class="vo-steps"><li><span><b>Bring it</b>What you want to say</span></li><li><span><b>Say it</b>I guide you on camera</span></li><li><span><b>Post it</b>8 clips back in a week</span></li></ol>
+          <div class="vo-price">A$995</div>
+          <a href="#inquire" class="btn-secondary" data-package="creator">Book a Clip Session</a>
+          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
           <li>About an hour on camera, three 4K cameras and premium mics</li>
           <li>Bring what you want to say. I help you shape it into strong openings</li>
           <li>I guide how you say it, take by take, so it comes across clearly</li>
@@ -1362,15 +1401,18 @@
           <li>First cut within 7 days</li>
           <li>2 rounds of revisions</li>
           <li>Use your clips anywhere, paid ads included</li>
-        </ul>
-        <a href="#inquire" class="btn-secondary" data-package="creator">Book a Clip Session</a>
-      </div>
-      <div class="tier">
-        <div class="tier-name">Full Production</div>
-        <div class="tier-price">A$1,900</div>
-        <div class="tier-period">at my set · A$2,200 on location</div>
-        <div class="tier-total">Recorded and edited</div>
-        <ul class="tier-list">
+        </ul><p class="pay-note">A$1,295 on location. No podcast needed.</p></details>
+        </div>
+      </article>
+      <article class="vo-card">
+        <div class="vo-img" style="background-image:url('/assets/img/bondi-host-guest-800.webp')"></div>
+        <div class="vo-body">
+          <div class="vo-name">Full Production</div>
+          <h3>A real show, <em>recorded and edited.</em></h3>
+          <ol class="vo-steps"><li><span><b>Sit down</b>A real conversation</span></li><li><span><b>I edit</b>The full episode</span></li><li><span><b>Share it</b>Episode and 8 clips</span></li></ol>
+          <div class="vo-price">A$1,900</div>
+          <a href="#inquire" class="btn-secondary" data-package="full">Book Full Production</a>
+          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
           <li>Three 4K cameras, lights and premium mics</li>
           <li>Multicam long-form edit, colour graded, audio mastered</li>
           <li>Suggested titles, description and chapters, ready for you to tweak</li>
@@ -1378,16 +1420,18 @@
           <li>First cut within 7 days</li>
           <li>2 rounds of revisions</li>
           <li>Use your clips anywhere, paid ads included</li>
-        </ul>
-        <a href="#inquire" class="btn-secondary" data-package="full">Book Full Production</a>
-      </div>
-      <div class="tier featured" id="signature">
-        <div class="tier-badge">Done for you</div>
-        <div class="tier-name">The Signature</div>
-        <div class="tier-price">A$11,950</div>
-        <div class="tier-period">from · or 3 payments of A$3,984</div>
-        <div class="tier-total">Your whole season, start to finish</div>
-        <ul class="tier-list">
+        </ul><p class="pay-note">A$2,200 on location.</p></details>
+        </div>
+      </article>
+      <article class="vo-card vo-feat" id="signature">
+        <div class="vo-img" style="background-image:url('/assets/img/bondi-set-wide-800.webp')"><span class="vo-tag">Done for you</span></div>
+        <div class="vo-body">
+          <div class="vo-name">The Signature</div>
+          <h3>Your whole season, <em>done for you.</em></h3>
+          <ol class="vo-steps"><li><span><b>Plan</b>Your show and launch</span></li><li><span><b>Film</b>4 episodes in 1 or 2 days</span></li><li><span><b>Launch</b>40 clips and a 30-day plan</span></li></ol>
+          <div class="vo-price"><small>from</small> A$11,950</div>
+          <a href="#inquire" class="btn-primary" data-package="signature">Apply for The Signature</a>
+          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
           <li>4 episodes filmed over 1 or 2 days, at my set or anywhere you like</li>
           <li>You host your own guests and I direct, or I interview you (A$13,950)</li>
           <li>4 full episodes edited, plus 40 hook-first clips</li>
@@ -1395,45 +1439,27 @@
           <li>A launch plan: 30 day release and posting calendar, launch day posts and a check-in call</li>
           <li>New show setup, plus 3 months of Gridline Premium to schedule and track every post</li>
           <li>Front of the queue. One spot a month, by application</li>
-        </ul>
-        <a href="#inquire" class="btn-primary" data-package="signature">Apply for The Signature</a>
-      </div>
+        </ul><p class="pay-note">Or 3 payments of A$3,984. One spot a month, by application.</p></details>
+        </div>
+      </article>
     </div>
     <h3 class="also-title">Also available</h3>
-    <div class="pricing-grid also-grid">
-      <div class="tier" id="edit-card">
-        <div class="tier-name">Edit only</div>
-        <div class="tier-price">A$995</div>
-        <div class="tier-period">per episode · you record, I edit</div>
-        <div class="tier-total">Already record your own show?</div>
-        <ul class="tier-list">
-          <li>Send me your camera and audio files</li>
-          <li>Multicam long-form edit, colour graded, audio mastered</li>
-          <li>8 hook-first clips</li>
-          <li>First cut within 7 days</li>
-          <li>Clips only? <a href="/remote-clips/">Remote clips from A$50 each</a></li>
-        </ul>
-        <a href="#inquire" class="btn-secondary" data-package="edit">Enquire about edit only</a>
+    <div class="vo-also">
+      <div class="vo-row" id="edit-card">
+        <div><div class="vo-name">Edit only</div><p>You record it, I edit it. Episode plus 8 clips.</p></div>
+        <div class="vo-row-price">A$995<small> an episode</small></div>
+        <a href="#inquire" class="btn-secondary" data-package="edit">Enquire</a>
       </div>
-      <div class="tier" id="production-card">
-        <div class="tier-name">Production days</div>
-        <div class="tier-price">A$2,000</div>
-        <div class="tier-period">from, per day · on location</div>
-        <div class="tier-total">Brand, corporate and travel shoots</div>
-        <ul class="tier-list">
-          <li>Multicam 4K shoot at your venue or location</li>
-          <li>Cameras, lights and premium mics, run by me</li>
-          <li>Interviews, panels, events and brand stories</li>
-          <li>Edits quoted per episode or video</li>
-          <li>Gear hire at cost, travel quoted per job</li>
-        </ul>
-        <a href="#inquire" class="btn-secondary" data-package="production">Enquire about a production day</a>
+      <div class="vo-row" id="production-card">
+        <div><div class="vo-name">Production days</div><p>Brand, corporate and event shoots, at your location.</p></div>
+        <div class="vo-row-price"><small>from </small>A$2,000<small> a day</small></div>
+        <a href="#inquire" class="btn-secondary" data-package="production">Enquire</a>
       </div>
     </div>
-    <p class="price-note">All prices in AUD. No GST (not GST-registered). On location is free within 45 minutes&rsquo; drive of my set in the Northern Rivers. Further than that, travel is A$1 a km for the extra distance, there and back. Interstate or overnight trips are quoted per job.</p>
+    <p class="price-note">Prices in AUD, no GST. Book monthly and save 10%. Every booking takes a 50% deposit.</p>
 
     <div class="reveal-more-wrap"><details class="reveal-more" id="addons-details">
-    <summary>More options</summary>
+    <summary>Extras, travel and fine print</summary>
     <div class="addons" id="addons">
       <div class="addons-label">Add-ons</div>
       <ul class="addons-list">
