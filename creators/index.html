@@ -1235,6 +1235,35 @@
   .tier-foot { margin-top: auto; display: flex; flex-direction: column; }
   @media (min-width: 861px) { .tier-foot { min-height: 232px; } }
   .hero-call-note { margin: 12px 0 0; font-size: 14px; line-height: 1.5; opacity: .8; max-width: 420px; }
+
+  /* visual offers */
+  .vo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:10px auto 18px;}
+  .vo-card{background:#111;border:1px solid #242424;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;}
+  .vo-card.vo-feat{border:2px solid var(--gold);box-shadow:0 10px 40px rgba(184,134,11,.18);}
+  .vo-img{height:190px;background-size:cover;background-position:center;position:relative;}
+  .vo-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,#111 100%);}
+  .vo-tag{position:absolute;top:14px;left:14px;z-index:1;background:var(--gold);color:#0A0A0A;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:20px;}
+  .vo-body{padding:4px 24px 24px;display:flex;flex-direction:column;flex:1;}
+  .vo-name{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .vo-card h3{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.1;color:#fff;margin-bottom:18px;}
+  .vo-card h3 em{color:var(--gold);font-style:italic;}
+  .vo-steps{list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:10px;margin:0 0 20px;padding:0;flex:1;}
+  .vo-steps li{counter-increment:s;display:flex;align-items:baseline;gap:10px;font-size:15px;color:#b0b0b0;}
+  .vo-steps li::before{content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font-size:12px;font-weight:700;display:grid;place-items:center;transform:translateY(-2px);}
+  .vo-steps b{color:#fff;font-weight:600;margin-right:4px;}
+  .vo-price{font-size:34px;font-weight:700;color:#fff;margin-bottom:14px;line-height:1;}
+  .vo-price small{font-size:14px;font-weight:400;color:#888;margin-right:4px;}
+  .vo-card .btn-primary,.vo-card .btn-secondary{display:block;text-align:center;text-transform:uppercase;letter-spacing:.04em;}
+  .vo-card .btn-secondary{color:#fff;border-color:#555;}
+  .vo-more{margin-top:14px;font-size:14px;color:#b0b0b0;}
+  .vo-more summary{cursor:pointer;color:#ddd;font-weight:600;list-style:none;}
+  .vo-more summary::after{content:' +';color:var(--gold);}
+  .vo-more[open] summary::after{content:' \2212';}
+  .vo-more .tier-list{margin:12px 0 8px;}
+  .vo-more .tier-list li{color:#b0b0b0;}
+  .vo-more .pay-note{color:#888;font-size:13px;}
+  .vo-extras summary{cursor:pointer;}
+  @media (max-width:900px){.vo-grid{grid-template-columns:1fr;max-width:460px;}}
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -1390,16 +1419,22 @@
     <div class="section-header center">
       <div class="eyebrow">For creators</div>
       <h2>Pick your package</h2>
-      <p>Start with a Clip Session. Upgrade to Full Production when you want the long-form show too. Already record your own show? Remote clips start at A$500.</p>
+      <p>Three ways to work together. Pick the one that sounds like you.</p>
     </div>
-    <div class="pricing-grid cs-grid cs-grid--3">
-      <div class="tier featured" id="cs-card">
-        <div class="tier-badge">Start here</div>
-        <div class="tier-name">Clip Session</div>
-        <div class="tier-price">A$995</div>
-        <div class="tier-period">at my set · A$1,295 on location</div>
-        <div class="tier-total">Your ideas, guided on camera: 8 ready-to-post clips</div>
-        <ul class="tier-list">
+    <div class="vo-grid">
+      <article class="vo-card vo-feat">
+        <div class="vo-img" style="background-image:url('/assets/img/bondi-solo-800.webp')"><span class="vo-tag">Start here</span></div>
+        <div class="vo-body">
+          <div class="vo-name">Clip Session</div>
+          <h3>Walk in with ideas. <em>Walk out with 8 clips.</em></h3>
+          <ol class="vo-steps">
+            <li><span><b>Bring it</b>What you want to say</span></li>
+            <li><span><b>Say it</b>I guide you on camera</span></li>
+            <li><span><b>Post it</b>8 clips back in a week</span></li>
+          </ol>
+          <div class="vo-price">A$995</div>
+          <a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Apply for a session</a>
+          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
           <li>About an hour on camera, three 4K cameras and premium mics</li>
           <li>Bring what you want to say. I help you shape it into strong openings</li>
           <li>I guide how you say it, take by take, so it comes across clearly</li>
@@ -1409,35 +1444,43 @@
           <li>First cut within 7 days, plus 2 rounds of revisions</li>
           <li>Extra clips A$50 each</li>
           <li>Paid in full once we&rsquo;ve agreed your date</li>
-        </ul>
-        <div class="tier-foot">
-        <a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Apply for a session</a>
-        <p class="pay-note">Sessions are by application. We start with a short call to make sure it&rsquo;s a good fit for both of us. If it is, I&rsquo;ll send your payment link to lock in your date.</p>
+        </ul><p class="pay-note">A$1,295 on location. Sessions are by application: a short call first, then your payment link to lock in your date.</p></details>
         </div>
-      </div>
-      <div class="tier">
-        <div class="tier-name">Full Production</div>
-        <div class="tier-price">A$1,900</div>
-        <div class="tier-period">at my set · A$2,200 on location</div>
-        <div class="tier-total">The upgrade: your full show, recorded and edited</div>
-        <ul class="tier-list">
+      </article>
+      <article class="vo-card">
+        <div class="vo-img" style="background-image:url('/assets/img/hero-bamboo-set-800.webp')"></div>
+        <div class="vo-body">
+          <div class="vo-name">Full Production</div>
+          <h3>Your whole show, <em>plus the clips.</em></h3>
+          <ol class="vo-steps">
+            <li><span><b>Sit down</b>A real conversation</span></li>
+            <li><span><b>I edit</b>The full episode</span></li>
+            <li><span><b>Share it</b>Episode and 8 clips</span></li>
+          </ol>
+          <div class="vo-price">A$1,900</div>
+          <a href="#book" class="btn-secondary" data-package="full">Upgrade to Full Production</a>
+          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
           <li>Everything in the Clip Session</li>
           <li>The same 8 hook-first clips, plus your whole episode edited</li>
           <li>Multicam long-form edit, colour graded, audio mastered</li>
           <li>Suggested titles, description and chapters, ready for you to tweak</li>
           <li>2 rounds of revisions</li>
-        </ul>
-        <div class="tier-foot">
-        <a href="#book" class="btn-secondary" data-package="full">Upgrade to Full Production</a>
-          <p class="pay-note">A 50% deposit locks the shoot day, with the balance due when your files are ready.</p>
+        </ul><p class="pay-note">A$2,200 on location. A 50% deposit locks the shoot day, with the balance due when your files are ready.</p></details>
         </div>
-      </div>
-      <div class="tier" id="remote-card">
-        <div class="tier-name">Remote clips</div>
-        <div class="tier-price">A$50</div>
-        <div class="tier-period">per clip · 10 clips minimum</div>
-        <div class="tier-total">Already recording? Send me your footage</div>
-        <ul class="tier-list">
+      </article>
+      <article class="vo-card" id="remote-card">
+        <div class="vo-img" style="background-image:url('/assets/img/indoor-bts-mat-800.webp')"></div>
+        <div class="vo-body">
+          <div class="vo-name">Remote clips</div>
+          <h3>Already filming? <em>Send it over.</em></h3>
+          <ol class="vo-steps">
+            <li><span><b>Upload</b>Your episode files</span></li>
+            <li><span><b>I pick</b>The moments that stop the scroll</span></li>
+            <li><span><b>Post it</b>Ready-to-go clips</span></li>
+          </ol>
+          <div class="vo-price"><small>from</small> A$500</div>
+          <a href="https://buy.stripe.com/28E14geVE3W40DkaXygMw02" target="_blank" rel="noopener" class="btn-secondary">Get 10 clips</a>
+          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
           <li>Send your episode files from wherever you record</li>
           <li>I pick the moments that stop the scroll</li>
           <li>Hook-first vertical clips with captions and music</li>
@@ -1446,17 +1489,14 @@
           <li>Daily Clips, a clip a day for a month: A$1,350 (A$45 a clip)</li>
           <li>1 round of revisions per clip</li>
           <li>Paid up front</li>
-        </ul>
-        <div class="tier-foot">
-        <a href="https://buy.stripe.com/28E14geVE3W40DkaXygMw02" target="_blank" rel="noopener" class="btn-secondary">Pay A$500 for 10 clips</a>
-          <p class="pay-note"><a href="/remote-clips/">See how remote clips work &rarr;</a></p>
+        </ul><p class="pay-note"><a href="/remote-clips/">See how remote clips work &rarr;</a></p></details>
         </div>
-      </div>
+      </article>
     </div>
-    <p class="price-note">All prices in AUD. No GST (not GST-registered). On location is free within 45 minutes&rsquo; drive of my set in the Northern Rivers. Further than that, travel is A$1 a km for the extra distance, there and back. Interstate or overnight trips are quoted per job.</p>
+    <p class="price-note">Prices in AUD, no GST. Book monthly and save 10%.</p>
 
-    <div class="addons" id="addons">
-      <div class="addons-label">Add-ons</div>
+    <details class="addons vo-extras" id="addons">
+      <summary class="addons-label">Extras, travel and fine print</summary>
       <ul class="addons-list">
         <li><strong>Extra clips</strong>Each clip is cut with the same care and finish as the Edge Within clips. Extra clips are A$50 each.</li>
         <li><strong>Cinematic clips</strong>Everything a standard clip has, plus extra flair: bolder animated text, sharper pacing and more punch. A$75 per clip, or add A$25 to upgrade any included clip.</li>
@@ -1474,7 +1514,7 @@
           <li><strong>Guest outreach</strong>Optional support if you want help booking.</li>
         </ul>
       </details>
-    </div>
+    </details>
   </div>
 </section>
 
