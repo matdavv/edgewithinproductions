@@ -1264,12 +1264,8 @@
   .hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,10,0.55) 0%, rgba(10,10,10,0.62) 45%, rgba(10,10,10,0.9) 80%, #0D0D0D 100%); }
   .s-hero.has-video > .s-wrap { position: relative; z-index: 1; }
   @media (max-width: 760px) { .hero-media::after { background: linear-gradient(180deg, rgba(10,10,10,0.7) 0%, rgba(10,10,10,0.74) 50%, rgba(10,10,10,0.92) 85%, #0D0D0D 100%); } }
-  .hero-loops { display: flex; justify-content: center; gap: 14px; margin: 30px auto 8px; max-width: 560px; }
-  .hero-loop { position: relative; flex: 1 1 0; max-width: 170px; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; border: 1px solid #2a2a2a; background: #111; text-decoration: none !important; }
-  .hero-loop video { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .hero-loop span { position: absolute; left: 8px; bottom: 8px; font-size: 12px; font-weight: 600; color: #fff; background: rgba(0,0,0,.6); padding: 3px 8px; border-radius: 99px; }
   .s-about .s-about-more { font-family: var(--sans); font-size: 18px; line-height: 1.6; color: #d8d8d8; margin-top: 14px; }
-  @media (max-width: 760px) { .hero-loops { gap: 8px; margin-top: 22px; } .hero-loop { border-radius: 10px; } .hero-loop span { font-size: 10px; left: 5px; bottom: 5px; padding: 2px 6px; } .s-about .s-about-more { font-size: 16px; } }
+  @media (max-width: 760px) { .s-about .s-about-more { font-size: 16px; } }
   .s-about .s-about-sub { font-family: var(--sans); font-size: 18px; color: var(--gold); margin-top: 10px; }
   .reel { list-style: none; }
   .case { max-width: 640px; margin: 0 auto; padding: 120px 22px 60px; }
@@ -1279,6 +1275,20 @@
   .case .client-card .client-meta { font-size: 16px; }
   .case .client-card li { font-size: 18px; }
   .case .client-result { font-size: 18px; }
+  .homepage-proof-grid { display:grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap:clamp(22px, 4vw, 52px); align-items:center; }
+  .homepage-proof-grid picture, .homepage-proof-grid img { display:block; width:100%; }
+  .homepage-proof-grid img { height:auto; border-radius:14px; border:1px solid #2a2a2a; }
+  .homepage-proof-grid h2 { text-align:left; margin:8px 0 14px; }
+  .homepage-proof-summary, .homepage-proof-credit, .homepage-service-note { font-family:var(--sans); color:#d6d6d6; }
+  .homepage-proof-summary { font-size:18px; line-height:1.55; }
+  .homepage-proof-grid blockquote { border-left:2px solid var(--gold); padding-left:16px; margin:18px 0 8px; font-size:clamp(19px, 2.6vw, 24px); line-height:1.4; font-style:italic; }
+  .homepage-proof-credit { font-size:15px; }
+  .homepage-proof-link, .homepage-service-note a { display:inline-flex; min-height:44px; align-items:center; color:var(--gold); }
+  .homepage-proof-link { margin-top:8px; }
+  .homepage-feature { grid-column:1 / -1; border-color:#685526; }
+  .homepage-feature .wall-label { margin:0 0 7px; }
+  .homepage-service-note { text-align:center; margin-top:14px; line-height:1.5; }
+  @media (max-width:760px) { .homepage-proof-grid { grid-template-columns:1fr; } .homepage-proof-grid picture { order:1; } }
   .case-link { text-align: center; margin-top: 18px; font-family: var(--sans); font-size: 16px; }
   .case-link a { color: var(--gold); display: inline-flex; align-items: center; min-height: 44px; }
   .pay-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 640px; margin: 0 auto; width: 100%; }
@@ -1409,26 +1419,55 @@
   })();
   </script>
   <div class="s-wrap">
-    <h1>I bring the studio.<br><em>You bring the story.</em></h1>
-    <p class="s-lead">Video podcasts for Northern Rivers creators, and clips for podcasts anywhere in Australia.</p>
+    <h1>One filming session.<br><em>A month of content.</em></h1>
+    <p class="s-lead">Video podcasts and short clips for founders and businesses in Byron Bay and the Northern Rivers. I bring the studio. You bring the story.</p>
     <div class="hero-btns">
-      <a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Book a free 30 minute call</a>
-      <a href="/remote-clips/" class="btn-secondary">Remote clips · 10 for A$500</a>
+      <a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Book a content planning call</a>
     </div>
-    <p class="hero-call-note">Leave with a free plan for your podcast or clips. <a href="#paths" class="hero-more">See packages</a></p>
-    <p class="hero-from">Byron Bay &amp; Northern Rivers</p>
-    <div class="hero-loops" aria-label="Short previews of clips I've made">
-      <a href="#clips" class="hero-loop"><video src="assets/reels/loop/ocean.mp4" poster="assets/reels/ocean.webp" autoplay muted loop playsinline preload="metadata" width="360" height="640" aria-hidden="true"></video><span>1.5M views</span></a>
-      <a href="#clips" class="hero-loop"><video src="assets/reels/loop/whatisforyou.mp4" poster="assets/reels/whatisforyou.webp" autoplay muted loop playsinline preload="metadata" width="360" height="640" aria-hidden="true"></video><span>1.3M views</span></a>
-      <a href="#clips" class="hero-loop"><video src="assets/reels/loop/matriarchy.mp4" poster="assets/reels/matriarchy.webp" autoplay muted loop playsinline preload="metadata" width="360" height="640" aria-hidden="true"></video><span>Client · 79K views</span></a>
+    <p class="hero-call-note">Free 30-minute call. We&rsquo;ll map out what to record and how to use it. <a href="#paths" class="hero-more">See services</a></p>
+  </div>
+</section>
+
+<section class="s-sec homepage-proof" id="client-proof" aria-labelledby="client-proof-title">
+  <div class="s-wrap homepage-proof-grid">
+    <picture><source type="image/webp" srcset="assets/img/hero-bamboo-set-800.webp"><img src="assets/img/hero-bamboo-set.jpg" alt="The InBluem podcast set among bamboo, with cameras and lighting" width="800" height="600" decoding="async"></picture>
+    <div>
+      <p class="wall-label">Client spotlight</p>
+      <h2 id="client-proof-title">How InBluem got its podcast made</h2>
+      <p class="homepage-proof-summary">I set up the studio on location, edited the show and clips, and got the podcast onto Spotify and Apple Podcasts.</p>
+      <blockquote>&ldquo;I didn't have time to do a podcast before. I always have time for Mat.&rdquo;</blockquote>
+      <p class="homepage-proof-credit">Montana Lower and Cooper &middot; InBluem video testimonial</p>
+      <a class="homepage-proof-link" href="/inbluem/">See the InBluem case study &rarr;</a>
     </div>
-    <script>if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('.hero-loop video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });</script>
-    <div class="s-stats">
-      <div class="s-stat"><b>27</b><span>episodes shipped</span></div>
-      <div class="s-stat"><b data-stat="views">8.4M</b><span>Reels views since Jan 2026</span></div>
-      <div class="s-stat"><b>$0</b><span>spent on ads</span></div>
+  </div>
+</section>
+
+<section class="s-sec" id="paths" aria-labelledby="service-title">
+  <div class="s-wrap">
+    <h2 id="service-title">Start with one episode</h2>
+    <p class="s-kicker">Book one shoot to start, or talk to me about a regular filming day.</p>
+    <div class="s-paths">
+      <a class="s-card homepage-feature" href="/business/">
+        <p class="wall-label">For founders and businesses</p>
+        <h3>Full Production</h3>
+        <p class="s-price">A$1,900 at my set &middot; A$2,200 at your place</p>
+        <p>I bring three 4K cameras, film your conversation and deliver one full edited episode plus eight short clips ready to post.</p>
+        <span class="s-go">See Full Production &rarr;</span>
+      </a>
+      <a class="s-card" href="/creators/">
+        <h3>Clip Session</h3>
+        <p class="s-price">A$995 at my set &middot; A$1,295 at your place</p>
+        <p>One guided hour on camera and eight edited clips. No full episode.</p>
+        <span class="s-go">See the Clip Session &rarr;</span>
+      </a>
+      <a class="s-card" href="/remote-clips/">
+        <h3>Remote Clips</h3>
+        <p class="s-price">10 for A$500</p>
+        <p>Already recording? Send your footage and get clips ready to post. Or get 30 for A$1,350.</p>
+        <span class="s-go">See Remote Clips &rarr;</span>
+      </a>
     </div>
-    <p class="s-stats-note">Numbers from my own show, <a href="https://edgewithinpodcast.com/" target="_blank" rel="noopener">Edge Within</a>, built with the same setup I bring to your shoot.</p>
+    <p class="homepage-service-note">Book monthly and save 10%. Planning a whole season? <a href="/business/#signature">See the Signature launch</a>.</p>
   </div>
 </section>
 
@@ -1444,7 +1483,7 @@
 <section class="section reels-section" id="clips">
   <div class="section-header center">
     <h2>Clips like these, from every shoot.</h2>
-    <p class="hook-note">Hook-first means each clip opens on the line that makes people stop scrolling. Four are from my own show, one from a client.</p>
+    <p class="hook-note">See how a full conversation becomes a short clip. One is from InBluem and four are from my own show.</p>
   </div>
   <div class="reels-row" role="list">
       <figure class="reel" role="listitem">
@@ -1486,48 +1525,12 @@
   <p class="reels-more"></p>
 </section>
 
-<section class="s-sec" id="paths">
-  <div class="s-wrap">
-    <h2>Video podcast production in Byron Bay</h2>
-    <p class="s-kicker">Pick what you need</p>
-    <div class="s-paths">
-      <a class="s-card" href="/remote-clips/">
-        <h3>Clips</h3>
-        <p class="s-price">A$500</p>
-        <p>Send your own footage. 10 clips back, ready to post. Or 30 for A$1,350.</p>
-        <span class="s-go">See remote clips &rarr;</span>
-      </a>
-      <a class="s-card" href="/creators/">
-        <h3>Clip Session</h3>
-        <p class="s-price">A$995</p>
-        <p class="s-place">At my set. A$1,295 at your place.</p>
-        <p>You bring what you want to say, and I guide how you say it so each clip lands. One hour on camera, 8 clips. No full episode.</p>
-        <span class="s-go">See the Clip Session &rarr;</span>
-      </a>
-      <a class="s-card" href="/business/">
-        <h3>Full Production</h3>
-        <p class="s-price">A$1,900</p>
-        <p class="s-place">At my set. A$2,200 at your place.</p>
-        <p>Filmed on three 4K cameras, your whole episode edited, plus 8 clips.</p>
-        <span class="s-go">See Full Production &rarr;</span>
-      </a>
-      <a class="s-card" href="/business/#signature">
-        <h3>The Signature</h3>
-        <p class="s-price">From A$11,950</p>
-        <p>Your whole season, done for you. 4 episodes, 40 clips, published, with a launch plan.</p>
-        <span class="s-go">See The Signature &rarr;</span>
-      </a>
-    </div>
-    <p style="text-align:center;margin:18px 0 0;opacity:.8">Book monthly and save 10%.</p>
-  </div>
-</section>
-
 <section class="s-sec" id="how-it-works">
   <div class="s-wrap">
     <h2>How it works</h2>
     <ol class="hiw-steps">
-      <li><span class="hiw-n" aria-hidden="true">01</span><h3>Setup and record</h3><p>Three 4K cameras (two Blackmagic Pocket 4Ks plus a DJI Osmo Pocket 4P for the wide), soft lighting and broadcast mics into a Zoom H6, all set up and tested before you arrive. You just sit down and talk.</p></li>
-      <li><span class="hiw-n" aria-hidden="true">02</span><h3>Edit and grade</h3><p>A multi-camera edit, colour graded in DaVinci Resolve, with clean audio and hook-first vertical clips cut from your best moments.</p></li>
+      <li><span class="hiw-n" aria-hidden="true">01</span><h3>Setup and record</h3><p>I set up the cameras, lighting and sound at your place or mine. You sit down and talk.</p></li>
+      <li><span class="hiw-n" aria-hidden="true">02</span><h3>Edit and grade</h3><p>I edit the full episode and turn the strongest moments into captioned clips.</p></li>
       <li><span class="hiw-n" aria-hidden="true">03</span><h3>Review and post</h3><p>Your first cut is back within <span data-turnaround>7</span> days, with two rounds of tweaks, exported and ready to post wherever your audience is.</p></li>
     </ol>
     <div class="hiw-photos">
@@ -1588,14 +1591,13 @@
         <figcaption><span class="t-name">Danny Ingram</span><span class="t-role">Musician, vocal coach, yoga and movement teacher, and community organiser</span></figcaption>
       </figure>
     </div>
-    <p class="case-link"><a href="/inbluem/">Read how I produced InBluem, start to finish &rarr;</a></p>
   </div>
 </section>
 
 <section class="s-sec s-book" id="book">
   <div class="s-wrap">
-    <h2>Book a time</h2>
-    <p class="s-lead">Pick a time for a free 30 minute call.</p>
+    <h2>Book a content planning call</h2>
+    <p class="s-lead">Pick a time for a free 30-minute call about what to record and how to get it out into the world.</p>
     <div class="cal-mobile">
         <a class="btn-primary" href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener">Pick a time</a>
         <p>Opens Calendly in a new tab. Free 30 minute call.</p>
