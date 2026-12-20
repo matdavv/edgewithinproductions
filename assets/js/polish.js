@@ -16,7 +16,33 @@
   // Mobile sticky bar: tuck it away while the hero buttons, the booking section or the footer
   // are on screen, so it never covers the buttons or form it duplicates. Without JS it stays as before.
   var cta = document.querySelector('.mobile-cta');
-  if (cta && 'IntersectionObserver' in window) {
+  if (cta && cta.hasAttribute('data-after-hero')) {
+    var primary = document.querySelector('#top .hero-btns .btn-primary');
+    var mainNav = document.querySelector('nav[aria-label="Main"]');
+    var booking = document.getElementById('book');
+    var foot = document.querySelector('footer');
+    var pendingFrame = false;
+    function onScreen(el, top) {
+      if (!el) return false;
+      var box = el.getBoundingClientRect();
+      return box.bottom > top && box.top < window.innerHeight;
+    }
+    function updateBookingBar() {
+      pendingFrame = false;
+      var top = mainNav ? mainNav.getBoundingClientRect().bottom : 0;
+      var passedPrimary = primary && primary.getBoundingClientRect().bottom <= top;
+      cta.classList.toggle('cta-hidden', !passedPrimary || onScreen(booking, top) || onScreen(foot, top));
+    }
+    function requestBookingUpdate() {
+      if (!pendingFrame) { pendingFrame = true; requestAnimationFrame(updateBookingBar); }
+    }
+    window.addEventListener('scroll', requestBookingUpdate, { passive: true });
+    window.addEventListener('resize', requestBookingUpdate);
+    window.addEventListener('load', requestBookingUpdate);
+    window.addEventListener('pageshow', requestBookingUpdate);
+    if (document.fonts) document.fonts.ready.then(requestBookingUpdate);
+    updateBookingBar();
+  } else if (cta && 'IntersectionObserver' in window) {
     var seen = new Set();
     var cio = new IntersectionObserver(function(es){
       es.forEach(function(e){ if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });

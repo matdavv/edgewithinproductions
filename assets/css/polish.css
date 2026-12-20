@@ -210,3 +210,11 @@ details.reveal-more > summary:hover { background: rgba(184,134,11,0.12); }
   .site-footer .footer-abn { flex-direction: row !important; flex-wrap: wrap; column-gap: 16px; }
   .site-footer .footer-abn > .nowrap { flex-basis: 100%; }
 }
+
+/* Desktop wordmark and menu are separate flex items; the phone header is unchanged. */
+@media (min-width:1101px) {
+  nav[aria-label="Main"] { padding-inline:clamp(28px, 4vw, 72px); }
+  nav[aria-label="Main"] > .wordmark { position:static; left:auto; top:auto; transform:none; flex-shrink:0; margin:0; }
+  nav[aria-label="Main"] > .nav-links { margin-left:auto; }
+}
+.mobile-cta[data-after-hero].cta-hidden { visibility:hidden; }

@@ -1278,6 +1278,15 @@
 
   #pricing .vo-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
   @media (max-width:900px) { #pricing .vo-grid { grid-template-columns:1fr; } }
+  #pricing .vo-img { height:clamp(118px, 13vw, 156px); }
+  #pricing .vo-img--launch { background-position:center 47%; }
+  #pricing .vo-row-price--custom { font-size:17px; }
+  @media (min-width:901px) { #pricing .vo-grid .vo-place { min-height:2.8em; } }
+  #top .hero-more { display:inline-flex; min-height:44px; align-items:center; }
+  @media (max-width:860px) {
+    #top .hero-btns .btn-primary { flex:0 1 auto; width:min(100%, 320px); }
+    #top .hero-call-note .hero-more { display:flex; width:max-content; margin:0 auto; }
+  }
 
   .buyer-evidence .why-block { margin-bottom:26px; }
   .buyer-evidence .proof-line { text-align:center; margin:22px auto 0; max-width:760px; }
@@ -1285,7 +1294,7 @@
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/polish.css?v=25">
+<link rel="stylesheet" href="/assets/css/polish.css?v=26">
 <script>document.documentElement.classList.add('js');</script>
 <script src="/assets/js/track.js?v=1"></script>
 </head>
@@ -1318,10 +1327,9 @@
   </div>
   <div class="hero-cta">
     <div class="hero-btns">
-      <a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Book a content planning call</a>
-      <a href="#pricing" class="btn-secondary">See prices and inclusions</a>
+      <a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Book a planning call</a>
     </div>
-    <p class="hero-call-note">Free 30-minute call. We&rsquo;ll talk through your show idea and what to record first.</p>
+    <p class="hero-call-note">Free 30-minute call. We&rsquo;ll talk through what to record first. <a href="#pricing" class="hero-more">See pricing</a></p>
     <div class="pill lp-hero-offer">Byron Bay &amp; Northern Rivers</div>
   </div>
 </section>
@@ -1355,12 +1363,13 @@
         </div>
       </article>
       <article class="vo-card" id="signature">
-        <div class="vo-img" style="background-image:url('/assets/img/bondi-set-wide-800.webp')"></div>
+        <div class="vo-img vo-img--launch" style="background-image:url('/assets/img/garden-shoot-800.webp')" aria-hidden="true"></div>
         <div class="vo-body">
           <div class="vo-name">The Signature &middot; Season Launch</div>
           <h3>Four episodes. <em>A launch handled for you.</em></h3>
           <ol class="vo-steps"><li><span><b>Plan</b>Your show and launch</span></li><li><span><b>Film</b>4 episodes in 1 or 2 days</span></li><li><span><b>I launch it</b>Four published episodes, 40 clips and a 30-day plan</span></li></ol>
           <div class="vo-price"><small>from</small> A$11,950</div>
+          <p class="vo-place">I publish and launch it for you.</p>
           <a href="#inquire" class="btn-secondary" data-package="signature">Enquire about a season launch</a>
           <details class="vo-more"><summary>See the full launch scope</summary><ul class="tier-list">
           <li>4 episodes filmed over 1 or 2 days, at my set or anywhere you like</li>
@@ -1382,9 +1391,9 @@
         <a href="#inquire" class="btn-secondary" data-package="edit">Enquire</a>
       </div>
       <div class="vo-row" id="production-card">
-        <div><div class="vo-name">Production days</div><p>Brand, corporate and event shoots, at your location.</p></div>
-        <div class="vo-row-price"><small>from </small>A$2,000<small> a day</small></div>
-        <a href="#inquire" class="btn-secondary" data-package="production">Enquire</a>
+        <div><div class="vo-name">Brand &amp; Event Filming</div><p>On-location filming for brand, corporate and live events. I quote based on shoot length, crew and any editing you need.</p></div>
+        <div class="vo-row-price vo-row-price--custom">Custom quote</div>
+        <a href="#inquire" class="btn-secondary" data-package="production">Request a quote</a>
       </div>
     </div>
     <p class="price-note">Prices in AUD, no GST. Book monthly and save 10%. Full Production takes a 50% deposit; see payment details below.</p>
@@ -1534,7 +1543,7 @@
               <option value="creator">Clip Session · from A$995</option>
               <option value="signature">Season Launch (The Signature) · from A$11,950</option>
               <option value="edit">Edit only · your recording · A$995/ep</option>
-              <option value="production">Production days · from A$2,000</option>
+              <option value="production">Brand &amp; Event Filming · custom quote</option>
               <option value="call">A quick call first</option>
               <option value="not-sure">Not sure yet</option>
             </select>
@@ -1613,11 +1622,11 @@
     </div>
     <div class="faq-item">
       <button type="button" class="faq-q" aria-expanded="false">How do the package prices work?</button>
-      <div class="faq-a">Full Production is A$1,900 at my set or A$2,200 on location, including one full episode and eight clips. The Signature starts at A$11,950 for four episodes, 40 clips, publishing and a launch plan (A$13,950 if I interview you). Book monthly and save 10%. Edit-only work and production days are listed above. Extra clips are A$50 each.</div>
+      <div class="faq-a">Full Production is A$1,900 at my set or A$2,200 on location, including one full episode and eight clips. The Signature starts at A$11,950 for four episodes, 40 clips, publishing and a launch plan (A$13,950 if I interview you). Book monthly and save 10%. Edit-only work is priced above. Brand &amp; Event Filming is quoted separately. Extra clips are A$50 each.</div>
     </div>
     <div class="faq-item">
       <button type="button" class="faq-q" aria-expanded="false">How do payment and cancellations work?</button>
-      <div class="faq-a">Full Production, edit-only work and production days take a 50% deposit, with the balance due when your files are ready. You can also pay in full up front. The Signature is paid in three monthly payments: before filming, before the first delivery and before the last two episodes go live. You get one free reschedule with 48 hours&rsquo; notice, and weather moves are always free. See the <a href="/terms/">terms</a>.</div>
+      <div class="faq-a">Full Production, edit-only work and Brand &amp; Event Filming take a 50% deposit, with the balance due when your files are ready. You can also pay in full up front. The Signature is paid in three monthly payments: before filming, before the first delivery and before the last two episodes go live. You get one free reschedule with 48 hours&rsquo; notice, and weather moves are always free. See the <a href="/terms/">terms</a>.</div>
     </div>
     <div class="faq-item">
       <button type="button" class="faq-q" aria-expanded="false">Do you pay for referrals?</button>
@@ -1677,7 +1686,7 @@
   <p class="footer-abn">&copy; 2026 Edge Within Productions <span class="fsep" aria-hidden="true">&middot;</span> <span class="nowrap">ABN 80 950 408 759</span> <span class="fsep" aria-hidden="true">&middot;</span> <a href="mailto:mat@edgewithinproductions.com">mat@edgewithinproductions.com</a> <span class="fsep" aria-hidden="true">&middot;</span> <span class="footer-legal"><a href="/terms/">Terms</a> <a href="/privacy/">Privacy</a></span></p>
 </footer>
 
-<a href="#book" class="mobile-cta">Book a free 30 minute call</a>
+<a href="#book" class="mobile-cta cta-hidden" data-after-hero>Book a planning call</a>
 
 <script>
   const hamburger = document.getElementById('hamburger');
@@ -1862,6 +1871,6 @@
     box.appendChild(f); box.classList.add('loaded'); const fb = document.createElement('p'); fb.className = 'cal-fallback-small'; fb.innerHTML = 'Calendar not loading? <a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener">Open it in Calendly</a>.'; box.after(fb); f.focus();
   }));
 </script>
-<script src="/assets/js/polish.js?v=20" defer></script>
+<script src="/assets/js/polish.js?v=21" defer></script>
 </body>
 </html>
