@@ -1290,6 +1290,15 @@
 
   .buyer-evidence .why-block { margin-bottom:26px; }
   .buyer-evidence .proof-line { text-align:center; margin:22px auto 0; max-width:760px; }
+  .partner-extras { max-width:1080px; margin:36px auto 24px; }
+  .partner-extras > .also-title { margin:0 0 16px; }
+  .partner-extras-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  .partner-extras article { background:#111; border:1px solid #242424; border-radius:14px; padding:18px 20px; }
+  .partner-extras h4 { font-size:1.25rem; margin:0 0 6px; }
+  .partner-extras p { font-size:15px; color:#b0b0b0; margin:0; }
+  .partner-extras article > a { display:inline-flex; min-height:44px; align-items:center; }
+  .partner-extras .partner-disclosure { margin:8px 0 0; text-align:center; font-size:13px; }
+  @media (max-width:700px) { .partner-extras-grid { grid-template-columns:1fr; } }
   .buyer-alternatives a, .hero-call-note a { color:var(--gold); text-decoration:underline; text-underline-offset:3px; }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -1400,6 +1409,22 @@
     <p class="price-note">Prices in AUD, no GST. Book monthly and save 10%. Full Production takes a 50% deposit; see payment details below.</p>
 
     <p class="price-note buyer-alternatives">Just need filmed short clips? <a href="/creators/#pricing">See the Creator Clip Session</a>. Already recording? <a href="/remote-clips/#pricing">See Remote Clips</a>.</p>
+    <section class="partner-extras buyer-alternatives" id="partner-extras" aria-labelledby="partner-extras-title">
+      <h3 class="also-title" id="partner-extras-title">Optional extras</h3>
+      <div class="partner-extras-grid">
+        <article>
+          <h4>Pre-shoot voice coaching</h4>
+          <p>Work with Danny before filming to warm up your voice, find your delivery and feel more natural on camera.</p>
+          <a href="#inquire" data-package="voice-coaching">Ask about coaching</a>
+        </article>
+        <article>
+          <h4>Gridline scheduling &amp; analytics</h4>
+          <p>Want to manage your own clips after delivery? Use Zac&rsquo;s Gridline to schedule posts and see what&rsquo;s working. Managed launch support is part of <a href="#signature">Signature</a>.</p>
+          <a href="#inquire" data-package="gridline">Ask about Gridline</a>
+        </article>
+      </div>
+      <p class="partner-disclosure">I may earn a commission if you sign up through a referral.</p>
+    </section>
     <div class="reveal-more-wrap"><details class="reveal-more" id="addons-details">
     <summary>Extras, travel and fine print</summary>
     <div class="addons" id="addons">
@@ -1545,6 +1570,8 @@
               <option value="signature">Season Launch (The Signature) · from A$11,950</option>
               <option value="edit">Edit only · your recording · A$995/ep</option>
               <option value="production">Brand &amp; Event Filming · custom quote</option>
+              <option value="voice-coaching">Pre-shoot voice coaching</option>
+              <option value="gridline">Gridline scheduling &amp; analytics</option>
               <option value="call">A quick call first</option>
               <option value="not-sure">Not sure yet</option>
             </select>
@@ -1738,7 +1765,7 @@
 
   const META_PIXEL_ID = window.EW_META_PIXEL_ID || '';
   const PACKAGE_VALUES = { creator: 995, full: 1900, signature: 11950, series: 7000, monthly: 9900, production: 2000, edit: 995, remote: 500, remote10: 500, remote30: 1350 };
-  const PACKAGE_OPTIONS = ['creator', 'full', 'signature', 'series', 'monthly', 'production', 'edit', 'call', 'not-sure'];
+  const PACKAGE_OPTIONS = ['creator', 'full', 'signature', 'series', 'monthly', 'production', 'edit', 'voice-coaching', 'gridline', 'call', 'not-sure'];
 
   function initMetaPixel(id) {
     if (!id || window.fbq) return;
