@@ -1278,6 +1278,11 @@
 
   .buyer-evidence .why-block { margin-bottom:26px; }
   .buyer-evidence .proof-line { text-align:center; margin:22px auto 0; max-width:760px; }
+  .creator-next { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; max-width:780px; margin:24px auto; }
+  .creator-next article { padding:18px 20px; border:1px solid rgba(195,163,100,.25); border-radius:8px; }
+  .creator-next h3 { font-size:1.25rem; margin:0 0 4px; }
+  .creator-next p { margin:0 0 6px; }
+  @media (max-width:600px) { .creator-next { grid-template-columns:1fr; gap:10px; } }
   .buyer-alternatives a, .hero-call-note a { color:var(--gold); text-decoration:underline; text-underline-offset:3px; }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -1359,7 +1364,19 @@
       </article>
     </div>
     <p class="price-note">Prices in AUD, no GST. Book monthly and save 10%.</p>
-    <p class="price-note buyer-alternatives" id="remote-card">Want the full episode too? <a href="/business/#full-production">See Full Production</a>. Already filming your own episodes? <a href="/remote-clips/#pricing">See Remote Clips</a>.</p>
+    <p class="price-note buyer-alternatives" id="remote-card">Already filming your own episodes? <a href="/remote-clips/#pricing">See Remote Clips</a>.</p>
+    <div class="creator-next buyer-alternatives" aria-label="Full podcast production options">
+      <article>
+        <h3>One full episode</h3>
+        <p>I film and edit your full podcast episode and deliver eight release-ready clips.</p>
+        <a href="/business/#full-production">See Full Production</a>
+      </article>
+      <article>
+        <h3>A full season and launch</h3>
+        <p>Four episodes, 40 clips and a launch plan, with clip scheduling and monthly analytics through Gridline.</p>
+        <a href="/business/#signature">See the Signature Season Launch</a>
+      </article>
+    </div>
 
     <details class="addons vo-extras" id="addons">
       <summary class="addons-label">Extras, travel and fine print</summary>
