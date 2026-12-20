@@ -1275,6 +1275,13 @@
   .vo-row-price small{font-size:13px;font-weight:400;color:#888;}
   .vo-row .btn-secondary{text-align:center;color:#fff;border-color:#555;text-transform:uppercase;letter-spacing:.04em;}
   @media (max-width:700px){.vo-row{grid-template-columns:1fr;gap:10px;}}
+
+  #pricing .vo-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  @media (max-width:900px) { #pricing .vo-grid { grid-template-columns:1fr; } }
+
+  .buyer-evidence .why-block { margin-bottom:26px; }
+  .buyer-evidence .proof-line { text-align:center; margin:22px auto 0; max-width:760px; }
+  .buyer-alternatives a, .hero-call-note a { color:var(--gold); text-decoration:underline; text-underline-offset:3px; }
 </style>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -1293,9 +1300,9 @@
   </button>
   <ul class="nav-links" id="nav-menu">
     <li><a href="/">Home</a></li>
-    <li><a href="/creators/">Creators</a></li>
     <li><a href="/business/" aria-current="page">Business</a></li>
-    <li><a href="/remote-clips/">Remote clips</a></li>
+    <li><a href="/creators/">Creators</a></li>
+    <li><a href="/remote-clips/">Remote Clips</a></li>
     <li><a href="https://edgewithinpodcast.com/" target="_blank" rel="noopener" aria-label="The Show (opens in a new tab)">The Show <span aria-hidden="true">&#8599;</span></a></li>
     <li><a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="nav-cta">Book a call</a></li>
   </ul>
@@ -1306,20 +1313,110 @@
 <section class="hero" id="top">
   <div class="hero-copy">
     <div class="eyebrow">For founders and businesses</div>
-    <h1>Your expertise,<br><em>as a show people actually watch.</em></h1>
-    <p class="hero-sub">A done-for-you video podcast, filmed in 4K at my set or your place. You show up and talk. I film, edit and deliver ready-to-post content, and can handle more if you need it. Each episode fully edited plus 8 clips, first cut in <span class="nowrap"><span data-turnaround>7</span> days</span>.</p>
+    <h1>Video podcasts<br><em>for businesses.</em></h1>
+    <p class="hero-sub">You sit down and talk. I film at my set or your place, then deliver one full edited episode and eight short clips ready to post. Start with one shoot or make it a regular filming day.</p>
   </div>
   <div class="hero-cta">
     <div class="hero-btns">
-      <a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Book a free 30 minute call</a>
-      <a href="#pricing" class="btn-secondary">See packages</a>
+      <a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link class="btn-primary">Book a content planning call</a>
+      <a href="#pricing" class="btn-secondary">See prices and inclusions</a>
     </div>
-    <p class="hero-call-note">Leave with a free podcast plan: your show idea and first 5 episode topics.</p>
+    <p class="hero-call-note">Free 30-minute call. We&rsquo;ll talk through your show idea and what to record first.</p>
     <div class="pill lp-hero-offer">Byron Bay &amp; Northern Rivers</div>
   </div>
+</section>
+
+<section class="section-full" id="pricing">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="eyebrow">For businesses</div>
+      <h2>Start with Full Production</h2>
+      <p>One episode is enough to start. Choose a season launch if you want the entire rollout handled.</p>
+    </div>
+    <div class="vo-grid">
+      <article class="vo-card vo-feat" id="full-production">
+        <div class="vo-img" style="background-image:url('/assets/img/bondi-host-guest-800.webp')"><span class="vo-tag">Start here</span></div>
+        <div class="vo-body">
+          <div class="vo-name">Full Production</div>
+          <h3>One full episode <em>and eight clips.</em></h3>
+          <ol class="vo-steps"><li><span><b>Sit down</b>A real conversation</span></li><li><span><b>I edit</b>The full episode</span></li><li><span><b>Share it</b>Episode and 8 clips</span></li></ol>
+          <div class="vo-price">A$1,900</div>
+          <p class="vo-place">At my set. A$2,200 at your place.</p>
+          <a href="#inquire" class="btn-primary" data-package="full">Enquire about Full Production</a>
+          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
+          <li>Three 4K cameras, lights and premium mics</li>
+          <li>Multicam long-form edit, colour graded, audio mastered</li>
+          <li>Suggested titles, description and chapters, ready for you to tweak</li>
+          <li>8 hook-first clips</li>
+          <li>First cut within 7 days</li>
+          <li>2 rounds of revisions</li>
+          <li>Use your clips anywhere, paid ads included</li>
+        </ul><p class="pay-note">A$2,200 on location.</p></details>
+        </div>
+      </article>
+      <article class="vo-card" id="signature">
+        <div class="vo-img" style="background-image:url('/assets/img/bondi-set-wide-800.webp')"></div>
+        <div class="vo-body">
+          <div class="vo-name">The Signature</div>
+          <h3>Podcast season <em>launch.</em></h3>
+          <ol class="vo-steps"><li><span><b>Plan</b>Your show and launch</span></li><li><span><b>Film</b>4 episodes in 1 or 2 days</span></li><li><span><b>Launch</b>40 clips and a 30-day plan</span></li></ol>
+          <div class="vo-price"><small>from</small> A$11,950</div>
+          <a href="#inquire" class="btn-secondary" data-package="signature">Enquire about a season launch</a>
+          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
+          <li>4 episodes filmed over 1 or 2 days, at my set or anywhere you like</li>
+          <li>You host your own guests and I direct, or I interview you (A$13,950)</li>
+          <li>4 full episodes edited, plus 40 hook-first clips</li>
+          <li>Published to YouTube and Spotify, with thumbnails and write-ups</li>
+          <li>A launch plan: 30 day release and posting calendar, launch day posts and a check-in call</li>
+          <li>New show setup, plus 3 months of Gridline Premium to schedule and track every post</li>
+          <li>Front of the queue. One spot a month, by application</li>
+        </ul><p class="pay-note">Or 3 payments of A$3,984. One spot a month, by application.</p></details>
+        </div>
+      </article>
+    </div>
+    <h3 class="also-title">Also available</h3>
+    <div class="vo-also">
+      <div class="vo-row" id="edit-card">
+        <div><div class="vo-name">Edit only</div><p>You record it, I edit it. Episode plus 8 clips.</p></div>
+        <div class="vo-row-price">A$995<small> an episode</small></div>
+        <a href="#inquire" class="btn-secondary" data-package="edit">Enquire</a>
+      </div>
+      <div class="vo-row" id="production-card">
+        <div><div class="vo-name">Production days</div><p>Brand, corporate and event shoots, at your location.</p></div>
+        <div class="vo-row-price"><small>from </small>A$2,000<small> a day</small></div>
+        <a href="#inquire" class="btn-secondary" data-package="production">Enquire</a>
+      </div>
+    </div>
+    <p class="price-note">Prices in AUD, no GST. Book monthly and save 10%. Full Production takes a 50% deposit; see payment details below.</p>
+
+    <p class="price-note buyer-alternatives">Just need filmed short clips? <a href="/creators/#pricing">See the Creator Clip Session</a>. Already recording? <a href="/remote-clips/#pricing">See Remote Clips</a>.</p>
+    <div class="reveal-more-wrap"><details class="reveal-more" id="addons-details">
+    <summary>Extras, travel and fine print</summary>
+    <div class="addons" id="addons">
+      <div class="addons-label">Add-ons</div>
+      <ul class="addons-list">
+        <li><strong>Extra clips</strong>Each clip is cut with the same care and finish as the Edge Within clips. Extra clips are A$50 each.</li>
+        <li><strong>Episode trailer</strong>A short trailer to launch or promote the episode. A$100.</li>
+        <li><strong>Raw files</strong>All camera and audio files from your shoot, alongside any package. A$150.</li>
+        <li><strong>Paid ads included</strong>Use your clips anywhere: your own channels, and as paid ads to boost them. No extra fee.</li>
+        <li><strong>Extra revisions or extra work</strong>Revision rounds beyond those included, or any work outside the agreed scope. A$125 an hour.</li>
+        <li><strong>Custom thumbnail</strong>A$250 for your first design, which becomes your show's template. Every episode after that is free.</li>
+        <li><strong>Travel</strong>On location is free within 45 minutes&rsquo; drive of my set in the Northern Rivers. Further than that, travel is A$1 a km for the extra distance, there and back. Interstate or overnight trips are quoted per job.</li>
+      </ul>
+        <ul class="addons-list">
+          <li><strong>New show setup</strong>A$250 one-off. I set up your Spotify and Apple Podcasts listings. You supply logins and show details up front.</li>
+          <li><strong>Guest outreach</strong>Optional support if you want help booking.</li>
+        </ul>
+    </div>
+    </details></div>
+  </div>
+</section>
+
+<section class="section-full buyer-evidence" aria-label="Examples and testimonials">
+  <div class="section-inner">
 <div class="why-block" id="why">
-  <h2>Why a podcast, <em>why now</em></h2>
-  <p>Your customers are drowning in AI-written posts. They can't tell what's real any more, so they buy from people they trust. A podcast is the fastest way to let them hear you think, without writing a single post or selling to them.</p>
+  <h2>One conversation, <em>more ways to use it</em></h2>
+  <p>Give prospects a chance to hear how you think. Share the full conversation with people who want to go deeper, and use the short clips on your channels and in follow-ups.</p>
 </div>
 <div class="testimonial-pair t-stack">
   <!-- Testimonial: Montana Lower (InBluem), approved by Mat 29 Sep 2026. Video: Montana and Cooper, InBluem. -->
@@ -1347,6 +1444,7 @@
 </div>
   <!-- STATS (kept in step with edgewithinpodcast.com by the weekly number check). Source: Instagram Insights and the @edgewithinpodcast public profile, followers 24,913 (Metricool, 13 Dec 2026); 8.4M total reel views since launch, all 211 reels added up (15 Dec 2026); Instagram, last 90 days 16 Sep to 14 Dec 2026 (Meta Business Suite, read 16 Dec 2026): 1,030,617 accounts reached, 140,541 content interactions. -->
   <p class="proof-line"><strong>Same system behind Edge Within:</strong> <span data-stat="views">8.4M</span> Reels views and <span data-stat="followers">24.9K</span> followers since launching in Jan 2026, $0 spent on ads, 27 episodes shipped. <a href="https://open.spotify.com/show/6EJ2PRRlHMxoWW7Hct9iEs" target="_blank" rel="noopener">Spotify</a> &middot; <a href="https://www.youtube.com/@EdgeWithinPodcast" target="_blank" rel="noopener">YouTube</a> &middot; <a href="https://www.instagram.com/edgewithinpodcast/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
 </section>
 
 <section class="section reels-section" id="clips">
@@ -1396,111 +1494,6 @@
   <p class="reels-more"><a href="https://www.instagram.com/edgewithinpodcast/" target="_blank" rel="noopener">See more clips on Instagram →</a></p>
 </section>
 
-<section class="section-full" id="pricing">
-  <div class="section-inner">
-    <div class="section-header center">
-      <div class="eyebrow">For businesses</div>
-      <h2>A show your brand can run on.</h2>
-      <p>Start with one session to prove it. Go bigger when it works.</p>
-    </div>
-    <div class="vo-grid">
-      <article class="vo-card">
-        <div class="vo-img" style="background-image:url('/assets/img/garden-shoot-800.webp')"></div>
-        <div class="vo-body">
-          <div class="vo-name">Clip Session</div>
-          <h3>Your ideas, <em>made to stop the scroll.</em></h3>
-          <ol class="vo-steps"><li><span><b>Bring it</b>What you want to say</span></li><li><span><b>Say it</b>I guide you on camera</span></li><li><span><b>Post it</b>8 clips back in a week</span></li></ol>
-          <div class="vo-price">A$995</div>
-          <p class="vo-place">At my set. A$1,295 at your place.</p>
-          <a href="#inquire" class="btn-secondary" data-package="creator">Book a Clip Session</a>
-          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
-          <li>About an hour on camera, three 4K cameras and premium mics</li>
-          <li>Bring what you want to say. I help you shape it into strong openings</li>
-          <li>I guide how you say it, take by take, so it comes across clearly</li>
-          <li>8 hook-first vertical clips with captions and music</li>
-          <li>No podcast needed, and no full episode edit</li>
-          <li>First cut within 7 days</li>
-          <li>2 rounds of revisions</li>
-          <li>Use your clips anywhere, paid ads included</li>
-        </ul><p class="pay-note">A$1,295 on location. No podcast needed.</p></details>
-        </div>
-      </article>
-      <article class="vo-card">
-        <div class="vo-img" style="background-image:url('/assets/img/bondi-host-guest-800.webp')"></div>
-        <div class="vo-body">
-          <div class="vo-name">Full Production</div>
-          <h3>A real show, <em>recorded and edited.</em></h3>
-          <ol class="vo-steps"><li><span><b>Sit down</b>A real conversation</span></li><li><span><b>I edit</b>The full episode</span></li><li><span><b>Share it</b>Episode and 8 clips</span></li></ol>
-          <div class="vo-price">A$1,900</div>
-          <p class="vo-place">At my set. A$2,200 at your place.</p>
-          <a href="#inquire" class="btn-secondary" data-package="full">Book Full Production</a>
-          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
-          <li>Three 4K cameras, lights and premium mics</li>
-          <li>Multicam long-form edit, colour graded, audio mastered</li>
-          <li>Suggested titles, description and chapters, ready for you to tweak</li>
-          <li>8 hook-first clips</li>
-          <li>First cut within 7 days</li>
-          <li>2 rounds of revisions</li>
-          <li>Use your clips anywhere, paid ads included</li>
-        </ul><p class="pay-note">A$2,200 on location.</p></details>
-        </div>
-      </article>
-      <article class="vo-card vo-feat" id="signature">
-        <div class="vo-img" style="background-image:url('/assets/img/bondi-set-wide-800.webp')"><span class="vo-tag">Done for you</span></div>
-        <div class="vo-body">
-          <div class="vo-name">The Signature</div>
-          <h3>Your whole season, <em>done for you.</em></h3>
-          <ol class="vo-steps"><li><span><b>Plan</b>Your show and launch</span></li><li><span><b>Film</b>4 episodes in 1 or 2 days</span></li><li><span><b>Launch</b>40 clips and a 30-day plan</span></li></ol>
-          <div class="vo-price"><small>from</small> A$11,950</div>
-          <a href="#inquire" class="btn-primary" data-package="signature">Apply for The Signature</a>
-          <details class="vo-more"><summary>What&rsquo;s included</summary><ul class="tier-list">
-          <li>4 episodes filmed over 1 or 2 days, at my set or anywhere you like</li>
-          <li>You host your own guests and I direct, or I interview you (A$13,950)</li>
-          <li>4 full episodes edited, plus 40 hook-first clips</li>
-          <li>Published to YouTube and Spotify, with thumbnails and write-ups</li>
-          <li>A launch plan: 30 day release and posting calendar, launch day posts and a check-in call</li>
-          <li>New show setup, plus 3 months of Gridline Premium to schedule and track every post</li>
-          <li>Front of the queue. One spot a month, by application</li>
-        </ul><p class="pay-note">Or 3 payments of A$3,984. One spot a month, by application.</p></details>
-        </div>
-      </article>
-    </div>
-    <h3 class="also-title">Also available</h3>
-    <div class="vo-also">
-      <div class="vo-row" id="edit-card">
-        <div><div class="vo-name">Edit only</div><p>You record it, I edit it. Episode plus 8 clips.</p></div>
-        <div class="vo-row-price">A$995<small> an episode</small></div>
-        <a href="#inquire" class="btn-secondary" data-package="edit">Enquire</a>
-      </div>
-      <div class="vo-row" id="production-card">
-        <div><div class="vo-name">Production days</div><p>Brand, corporate and event shoots, at your location.</p></div>
-        <div class="vo-row-price"><small>from </small>A$2,000<small> a day</small></div>
-        <a href="#inquire" class="btn-secondary" data-package="production">Enquire</a>
-      </div>
-    </div>
-    <p class="price-note">Prices in AUD, no GST. Book monthly and save 10%. Every booking takes a 50% deposit.</p>
-
-    <div class="reveal-more-wrap"><details class="reveal-more" id="addons-details">
-    <summary>Extras, travel and fine print</summary>
-    <div class="addons" id="addons">
-      <div class="addons-label">Add-ons</div>
-      <ul class="addons-list">
-        <li><strong>Extra clips</strong>Each clip is cut with the same care and finish as the Edge Within clips. Extra clips are A$50 each.</li>
-        <li><strong>Episode trailer</strong>A short trailer to launch or promote the episode. A$100.</li>
-        <li><strong>Raw files</strong>All camera and audio files from your shoot, alongside any package. A$150.</li>
-        <li><strong>Paid ads included</strong>Use your clips anywhere: your own channels, and as paid ads to boost them. No extra fee.</li>
-        <li><strong>Extra revisions or extra work</strong>Revision rounds beyond those included, or any work outside the agreed scope. A$125 an hour.</li>
-        <li><strong>Custom thumbnail</strong>A$250 for your first design, which becomes your show's template. Every episode after that is free.</li>
-        <li><strong>Travel</strong>On location is free within 45 minutes&rsquo; drive of my set in the Northern Rivers. Further than that, travel is A$1 a km for the extra distance, there and back. Interstate or overnight trips are quoted per job.</li>
-      </ul>
-        <ul class="addons-list">
-          <li><strong>New show setup</strong>A$250 one-off. I set up your Spotify and Apple Podcasts listings. You supply logins and show details up front.</li>
-          <li><strong>Guest outreach</strong>Optional support if you want help booking.</li>
-        </ul>
-    </div>
-    </details></div>
-  </div>
-</section>
 
 <div class="form-section" id="book">
   <div class="form-inner">
@@ -1512,7 +1505,7 @@
 
       <div class="book-card">
         <div>
-          <h3>Book a 30-minute call</h3>
+          <h3>Book a content planning call</h3>
           <p>No pitch. We talk through your idea and see if we're a good fit for each other. I don't take on every project, and if it's not right, you've lost nothing.</p>
           <p class="free-call-offer">Book a free 30 minute call and leave with a podcast plan for your business: the show idea, your first 5 episode topics, and how the clips get used.</p>
         </div>
@@ -1539,7 +1532,7 @@
               <option value="" disabled>Select one</option>
               <option value="full" selected>Full Production · from A$1,900</option>
               <option value="creator">Clip Session · from A$995</option>
-              <option value="signature">The Signature · a whole season · from A$11,950</option>
+              <option value="signature">Season Launch (The Signature) · from A$11,950</option>
               <option value="edit">Edit only · your recording · A$995/ep</option>
               <option value="production">Production days · from A$2,000</option>
               <option value="call">A quick call first</option>
@@ -1620,11 +1613,11 @@
     </div>
     <div class="faq-item">
       <button type="button" class="faq-q" aria-expanded="false">How do the package prices work?</button>
-      <div class="faq-a">A Clip Session is A$995 (A$1,295 on location): about an hour on camera and 8 hook-first clips, with no long-form edit. Full Production is A$1,900 (A$2,200 on location) with the multicam long-form edit and 8 hook-first clips. The Signature is a whole season, done for you: 4 episodes and 40 clips, published, with a launch plan, from A$11,950 (A$13,950 if I interview you), paid in 3 monthly payments. Book monthly and save 10%. Production days start at A$2,000. Edit only, for shows you record yourself, is A$995 per episode with 8 clips. Every package includes using your clips in paid ads. Extra clips are A$50 each.</div>
+      <div class="faq-a">Full Production is A$1,900 at my set or A$2,200 on location, including one full episode and eight clips. The Signature starts at A$11,950 for four episodes, 40 clips, publishing and a launch plan (A$13,950 if I interview you). Book monthly and save 10%. Edit-only work and production days are listed above. Extra clips are A$50 each.</div>
     </div>
     <div class="faq-item">
       <button type="button" class="faq-q" aria-expanded="false">How do payment and cancellations work?</button>
-      <div class="faq-a">Every booking takes a 50% deposit to lock the shoot day, with the balance due when your files are ready to deliver. You can also pay in full up front. The Signature is paid in 3 monthly payments: the first before filming, the second before any episode is delivered, and the third before the last two episodes are published. You get one free reschedule with 48 hours&rsquo; notice, and weather moves are always free. Full details are in the <a href="/terms/">terms</a>.</div>
+      <div class="faq-a">Full Production, edit-only work and production days take a 50% deposit, with the balance due when your files are ready. You can also pay in full up front. The Signature is paid in three monthly payments: before filming, before the first delivery and before the last two episodes go live. You get one free reschedule with 48 hours&rsquo; notice, and weather moves are always free. See the <a href="/terms/">terms</a>.</div>
     </div>
     <div class="faq-item">
       <button type="button" class="faq-q" aria-expanded="false">Do you pay for referrals?</button>
@@ -1665,9 +1658,9 @@
     </div>
     <nav class="footer-cols" aria-label="Footer">
       <div class="fcol"><h2>Studio</h2><ul>
-        <li><a href="/creators/">Creators</a></li>
         <li><a href="/business/">Business</a></li>
-        <li><a href="/remote-clips/">Remote clips</a></li>
+        <li><a href="/creators/">Creators</a></li>
+        <li><a href="/remote-clips/">Remote Clips</a></li>
         <li><a href="/inbluem/">InBluem case study</a></li>
         <li><a href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener" data-booking-link>Book a call</a></li>
       </ul></div>
