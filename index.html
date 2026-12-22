@@ -331,24 +331,59 @@ html{scroll-padding-top:90px}header nav{font-size:1.01rem}.hero .btn{font-size:1
 </style><script src="/assets/js/track.js?v=1" defer></script><style>
 /* Keep the source portrait sharp at high display densities. */
 #about .mat-portrait{display:block;min-width:0;width:100%;height:clamp(320px,31vw,416px);object-fit:cover;object-position:50% 32%;border-radius:3px}
-.offer-links{flex-wrap:wrap;gap:14px 32px;text-align:center}
-.offer-links .series-link{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 18px}
-.offer-links a{display:inline-block;margin:0}
-.offer-links .session-link{position:relative}
-@media(min-width:1250px){.offer-links .session-link:before{content:"";position:absolute;left:-16px;top:4%;height:92%;border-left:1px solid var(--line)}}
+.offer-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;align-items:stretch;text-align:center;padding:0 var(--pad)}
+.offer-links a{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;margin:0;border:0;padding:23px 12px;color:#f7f0e3;line-height:1.4;transition:background .2s}
+.offer-links a+a{border-left:1px solid var(--line)}
+.offer-links a:hover,.offer-links a:focus-visible{background:#ffffff0b}
+.offer-links b{font-size:1.12rem;color:var(--g)}
+.offer-links small{font-size:.86rem;color:#ccc7bd}
+.offer-links .pick{background:#e5b9600d;box-shadow:inset 0 3px var(--g)}
+.offer-links .pick small{color:var(--g);font-weight:600}
+#voice-partnership{padding-block:clamp(58px,6vw,94px)}
+#voice-partnership>*{min-width:0}
+#voice-partnership .label{line-height:1.5}
+#voice-partnership h2{margin:22px 0 24px;font-size:clamp(2.8rem,5.2vw,5.7rem)}
+#voice-partnership h2 em{display:block}
+#voice-partnership h3{font:600 clamp(1.35rem,2vw,1.8rem)/1.25 J;text-transform:none;letter-spacing:0;margin:0 0 15px}
+#voice-partnership .amount{font-size:clamp(1.25rem,1.7vw,1.6rem);color:var(--g);line-height:1.35;margin-top:23px}
+#voice-partnership .terms{font-size:.98rem;margin-top:6px;line-height:1.55;color:#d4d1c9}
+#voice-partnership .flex{margin-top:24px;gap:16px 22px}
+#voice-partnership .btn{margin:0}
+@media(max-width:810px){
+  .offer-links{grid-template-columns:1fr;padding:0}
+  .offer-links a{padding:15px var(--pad);gap:2px}
+  .offer-links a+a{border-left:0;border-top:1px solid var(--line)}
+  .offer-links .pick{box-shadow:inset 3px 0 var(--g)}
+  .offer-links b{font-size:1.04rem}
+  #voice-partnership{grid-template-columns:1fr;gap:28px}
+}
 @media(max-width:730px){
-  .offer-links{display:flex;flex-direction:column;gap:12px}
-  .offer-links .series-link{padding-bottom:12px;border-bottom:1px solid var(--line)}
   #about .mat-portrait{height:auto;aspect-ratio:7/5;max-height:415px}
 }
 </style></head><body><a class="skip" href="#main">Skip to content</a><header><a href="/" class="wordmark" aria-label="Edge Within Productions, home" translate="no"><span class="wm-word" aria-hidden="true"><span class="wm-edge">EDGE</span><span class="wm-within">WITHIN</span></span><span class="wm-sub" aria-hidden="true">PRODUCTIONS</span></a><nav aria-label="Main" id="nav"><a aria-current="page" href="/">Home</a><a href="/founder-series/">Founder Series</a><a href="/#work">Our work</a><a href="/#about">About</a><a href="https://edgewithinpodcast.com/" target="_blank" rel="noopener">The podcast ↗</a></nav><a class="btn" href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener">Book a call</a><button aria-label="Menu" aria-expanded="false" aria-controls="nav" class="menu">☰</button></header>
 <main id="main"><div id="home">
-<section class="hero"><div class="photo deck" role="img" aria-label="Outdoor interview on a timber deck"></div><div><div class="label">Byron Bay & Northern Rivers</div><h1>Connection<em>at Scale.</em></h1><p>We help purpose-led founders reach more people through short videos, photography and stories told in their own words.</p><div class="flex"><a href="/founder-series/" class="btn">Explore the Founder Series →</a><a href="#clips" class="link">Watch the clips</a></div></div>
+<section class="hero"><div class="photo deck" role="img" aria-label="Outdoor interview on a timber deck"></div><div><div class="label">Byron Bay & Northern Rivers</div><h1>Connection<em>at Scale.</em></h1><p>We help purpose-led founders reach more people through short videos, photography and stories told in their own words.</p><div class="flex"><a href="#voice-partnership" class="btn">Explore the Voice Partnership →</a><a href="#clips" class="link">Watch the clips</a></div></div>
 <div class="controls"><span aria-live="polite">On set &nbsp; / &nbsp; The deck</span><button aria-label="Previous set" data-step="-1"><svg viewBox="0 0 24 24"><path d="M15 5L8 12l7 7" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button><button aria-label="Next set" data-step="1"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button></div></section>
-<div class="band offer-links">
-  <div class="series-link"><span><i class="dot"></i>Two founding places for January 2027 · A$4,995 per month for three months</span> <a href="/founder-series/#pricing">See pricing and inclusions →</a></div>
-  <a class="session-link" href="#voice-session">One-off Voice Session · A$1,495 →</a>
+<div class="band offer-links" id="offers" role="group" aria-label="Compare production packages">
+  <a href="#voice-session"><b>Voice Session →</b><span>A$1,495 once</span><small>One recording and eight short videos</small></a>
+  <a href="#voice-partnership" class="pick"><b>Voice Partnership →</b><span>A$2,290 a month for three months</span><small>Recommended for ongoing content</small></a>
+  <a href="/founder-series/#pricing"><b>Founder Series →</b><span>A$4,995 a month for three months</span><small>Two founding places for January 2027</small></a>
 </div>
+<section class="block grid alt" id="voice-partnership" aria-labelledby="partnership-title">
+  <div>
+    <div class="label">Recommended ongoing package</div>
+    <h2 id="partnership-title">The Voice <em>Partnership.</em></h2>
+    <p>What’s one question your customers asked this week? Bring it to my Northern Rivers set. Each month, I’ll guide you through a 60-minute conversation and turn it into a full episode and four weeks of short videos.</p>
+  </div>
+  <div>
+    <h3>What you get each month</h3>
+    <p>One full episode edited for video and audio, eight vertical clips with on-screen captions and one round of clip revisions.</p>
+    <p>I’ll write eight suggested post captions and map out two posts a week. You choose where and when to publish.</p>
+    <p class="amount"><strong>A$2,290 per month for three months</strong></p>
+    <p class="terms">A$6,870 total · Billed monthly · No GST added · No automatic renewal</p>
+    <div class="flex"><a class="btn" href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener">Book a free 30-minute call →</a><a class="link" href="/voice-partnership/Voice-Partnership.pdf" target="_blank" rel="noopener">View the Voice Partnership PDF ↗</a></div>
+  </div>
+</section>
 <section id="intro" class="block grid"><div><div class="label">The Founder Series</div><h2>One conversation.<br><em>Four weeks of content.</em></h2></div><div><p>People get it when they talk to you. How do you give them that same feeling before they ever call? Mat starts with the questions your customers ask and guides you through one recorded conversation each month.</p><p>Each month you get 12 captioned videos, 15 photographs and 12 post captions. Gridline Premium helps us connect what people watch and save with the questions you hear from customers. Those questions shape the next shoot.</p><a class="link" href="/founder-series/">Explore the Founder Series →</a><br><a href="#insights" class="link">How we use Gridline Premium →</a></div></section><section class="grid block alt story" id="work">
 <div><div class="label">Founder story &nbsp; / &nbsp; InBluem</div><h2>Montana had the idea. <em>Time was the hurdle.</em></h2>
 <p>Montana Lower wanted to talk about what goes into skincare, the ethics behind her choices and the way we see ourselves. Finding time to produce a podcast kept putting that conversation on hold.</p>
@@ -407,14 +442,14 @@ html{scroll-padding-top:90px}header nav{font-size:1.01rem}.hero .btn{font-size:1
 </section>
 <section class="block alt" id="paths"><div class="label">Optional extras · AUD · No GST added</div><h2>Make it <em>your own.</em></h2>
 <details><summary>Extra clips or studio time</summary><p>From your session, add one edited clip for <strong>A$95</strong>, four for <strong>A$295</strong> or eight for <strong>A$495</strong>. We’ll check there’s enough strong material before you book extra clips. Extra studio time is <strong>A$395 per hour</strong>.</p><a class="link" href="mailto:mat@edgewithinproductions.com?subject=Session%20extras">Ask about extras →</a></details>
-<details><summary>Full episode or podcast launch</summary><p>Turn your session into a full video and audio episode <strong>from A$795</strong>.</p><p>Launching a show? <strong>From A$1,495</strong>, we include the episode edit, artwork direction, thumbnail, title, description, launch plan and help getting set up on YouTube, Spotify and Apple Podcasts.</p><a class="link" href="mailto:mat@edgewithinproductions.com?subject=Podcast%20launch">Plan your episode →</a></details>
+<details><summary>Full episode or podcast launch</summary><p>For a Voice Session or Founder Series recording, a full video and audio episode edit starts <strong>from A$795</strong>. The Voice Partnership already includes this edit.</p><p>Launching a show? <strong>From A$1,495</strong>, we include the episode edit, artwork direction, thumbnail, title, description, launch plan and help getting set up on YouTube, Spotify and Apple Podcasts.</p><a class="link" href="mailto:mat@edgewithinproductions.com?subject=Podcast%20launch">Plan your episode →</a></details>
 <details><summary>Already have your own footage?</summary><p>Turn one conversation into a month of content. If your recording has enough strong moments, we’ll edit <strong>30 clips for A$1,800</strong> so you can share one a day.</p><p>Start smaller with <strong>16 clips for A$1,120</strong>, <strong>8 for A$640</strong> or <strong>1 for A$95</strong>. The more clips you choose, the less you pay per clip.</p><p>Full episode edit <strong>from A$695</strong> · Full episode and eight clips <strong>from A$1,195</strong>.</p><p>Tell us the runtime, camera count and deadline. We’ll confirm the quote based on recording quality and complexity before arranging a secure handover. Ongoing editing is available by enquiry.</p><a class="link" href="/remote-clips/">Get an editing quote →</a></details><details><summary>Events and retreats</summary><p>We can bring an interview space to your gathering, speak with facilitators and capture participant stories with their permission. Send your date and location.</p><a class="link" href="mailto:mat@edgewithinproductions.com?subject=Events%20and%20retreats%20enquiry">Ask for a quote →</a></details><details><summary>Brand films and photography</summary><p>Show the people and decisions behind your business through portraits, behind-the-scenes photography or filming and a short brand film. Tell us where you plan to use the images.</p><a class="link" href="mailto:mat@edgewithinproductions.com?subject=Brand%20films%20and%20photography%20enquiry">Ask for a quote →</a></details><details><summary>Social media, websites and automation</summary><p>Ask about ongoing social media management with Maya or a website, AI training and automation with Zac. We’ll introduce you and agree on a separate quote before work begins.</p><a class="link" href="mailto:mat@edgewithinproductions.com?subject=Specialist%20enquiry">Ask Mat →</a></details></section></div><section class="block closing" id="book"><span id="plan"></span><div class="label">Free 30-minute planning call</div><h2>Let’s find your <em>first three stories.</em></h2><p>Bring a question your customers often ask. We’ll sketch three ideas for videos and see whether the series fits your business.</p><div class="flex"><a class="btn" href="https://calendly.com/edgewithinproductions/podcast-production-chat" target="_blank" rel="noopener">Book a planning call</a><a class="link" href="mailto:mat@edgewithinproductions.com">Email Mat</a></div><p>Free 30-minute call. No payment required.</p></section></main><footer><div><a href="/">Edge Within Productions</a><br><small>ABN 80 950 408 759</small></div><a href="mailto:mat@edgewithinproductions.com">mat@edgewithinproductions.com</a><a href="/#paths">Other services</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></footer><script>const $=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)];
 function menu(open){$('nav').classList.toggle('open',open);$('.menu').setAttribute('aria-expanded',open);$('.menu').textContent=open?'×':'☰'}
 $('.menu').onclick=()=>menu(!$('nav').classList.contains('open'));document.onkeydown=e=>{if(e.key==='Escape')menu(false)};
 all('nav a').forEach(a=>a.addEventListener('click',()=>menu(false)));
 let i=0;const scenes=[['deck','The deck'],['garden','The garden'],['bamboo','The bamboo grove']];all('[data-step]').forEach(b=>b.onclick=()=>{i=(i+Number(b.dataset.step)+3)%3;let photo=$('#home .photo');photo.className='photo '+scenes[i][0];photo.setAttribute('aria-label','Recording set at '+scenes[i][1]);$('.controls span').textContent='On set / '+scenes[i][1]});
 
-const legacy={'#client-proof':'work','#services':'paths','#pricing':'intro','#how-it-works':'intro','#recent-sets':'work','#clients':'work','#top':'home','#faq':'paths'};
+const legacy={'#client-proof':'work','#services':'paths','#pricing':'offers','#how-it-works':'intro','#recent-sets':'work','#clients':'work','#top':'home','#faq':'paths'};
 function jump(){if(legacy[location.hash])document.getElementById(legacy[location.hash]).scrollIntoView()}
 window.addEventListener('hashchange',jump);jump();
 document.addEventListener('play',e=>all('video').forEach(v=>{if(v!==e.target)v.pause()}),true);
